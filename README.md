@@ -8,7 +8,7 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ---
 
-## 🎮 Tính Năng Hiện Có (`v0.2.0-offline`)
+## 🎮 Tính Năng Hiện Có (`v0.2.1-offline`)
 
 - **Trọn bộ chế độ Offline 1:1:** Đầy đủ `ARCADE` (gồm cả Stage 9 / Red Time), `VS`, `STORY`, `SURVIVAL`, `TIME ATTACK`, `WATCH` và `CUSTOM → PRACTICE` (hỗ trợ đầy đủ COM Practice & tùy chỉnh).
 - **Tối ưu cực mạnh cho máy cấu hình thấp:** Hỗ trợ cấu hình đồ họa trực tiếp với 3 mức cài sẵn (`LOW-END (POTATO)`, `BALANCED (DEFAULT)`, `HIGH (HD 2X)`) cùng 9 tùy chọn (`MSAA OFF/4X`, `Scale 1X/Native/2X`, `PGXP`, `Filter`, `VSync`, `Aspect 4:3/Stretch`, `Alt+Enter` toàn màn hình).
@@ -21,7 +21,7 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ## 🚀 Hướng Dẫn Cài Đặt & Chơi
 
-1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.2.0-offline-win64.zip`**.
+1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.2.1-offline-win64.zip`**.
 2. Giải nén ra một thư mục bất kỳ (ví dụ `D:\BR2-Reborn\`).
 3. Copy tệp đĩa **`BR2RIP.bin`** (bản EU `SLES_017.22`) đặt **ngay cạnh `br2_app.exe`** (hoặc bên trong thư mục `CD\BR2RIP.bin`).
    ```text

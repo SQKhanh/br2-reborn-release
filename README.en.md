@@ -8,7 +8,7 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client buil
 
 ---
 
-## 🎮 Current Features (`v0.2.0-offline`)
+## 🎮 Current Features (`v0.2.1-offline`)
 
 - **Complete Offline Modes 1:1:** Full `ARCADE` (including Stage 9 / Red Time), `VS`, `STORY`, `SURVIVAL`, `TIME ATTACK`, `WATCH`, and `CUSTOM → PRACTICE` (with COM Practice & custom options).
 - **Low-End PC Optimizations:** Live render settings with 3 presets (`LOW-END (POTATO)`, `BALANCED (DEFAULT)`, `HIGH (HD 2X)`) and 9 toggles (`MSAA OFF/4X`, `Scale 1X/Native/2X`, `PGXP`, `Filter`, `VSync`, `Aspect 4:3/Stretch`, `Alt+Enter` fullscreen).
@@ -21,7 +21,7 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client buil
 
 ## 🚀 Quick Start
 
-1. Download **`br2-reborn-v0.2.0-offline-win64.zip`** from **[Releases](../../releases)**.
+1. Download **`br2-reborn-v0.2.1-offline-win64.zip`** from **[Releases](../../releases)**.
 2. Extract it to any folder (e.g., `D:\BR2-Reborn\`).
 3. Place your **`BR2RIP.bin`** (EU `SLES_017.22`) **next to `br2_app.exe`** (or inside `CD\BR2RIP.bin`).
    ```text
