@@ -2,33 +2,35 @@
 
 > 🌐 **Language:** [Tiếng Việt](README.md) | **English**
 
-Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (HD rendering + PGXP, no ePSXe emulator required), reproducing 1:1 gameplay behavior of the EU release (`SLES_017.22`).
+Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (HD rendering + PGXP, no ePSXe emulator required), reproducing 1:1 gameplay behavior of the EU release.
 
-> **BYO-Disc Notice:** This repository distributes **client binaries only (`br2_app.exe`)**. No game disc images (`BR2RIP.bin`), PlayStation BIOS, or copyrighted assets are included. Users must supply their own legal `BR2RIP.bin` (EU `SLES_017.22`) image.
+> **BYO-Disc Notice:** This repository distributes **client binaries only (`br2_app.exe`)**. No game disc images (`BR2RIP.bin`), PlayStation BIOS, or copyrighted assets are included. Users must supply their own legal `BR2RIP.bin` (EU) image.
 
 ---
 
-## 🎮 Current Features (`v0.3.0-lan`)
+## 🎮 Current Features (`v0.3.1-lan`)
 
-- **Integrated Single-File Launcher (`br2_app.exe`):** Opens directly into a lightweight Launcher that verifies `BR2RIP.bin`, provides an in-app Play Guide, quick Settings (`F1`), and mode selection for Offline or LAN Play.
+- **Integrated Single-File Launcher (`br2_app.exe`):** Clean GUI launch (no black console window), automatic intro/splash skip straight to the Main Menu (keeps the *"BLOODY ROAR TWO!"* callout; toggleable via `F1` → `SKIP INTRO`), **Maximize (`□`)** button on both Launcher and Game windows, resizable Launcher borders, and 5 `4:3` window presets (`800×600` to `1600×1200`) in `F1`.
 - **2P LAN Versus + Live Spectators:**
   - Host a room, auto-discover LAN rooms, or connect directly by IP with customizable port (default `47220`).
   - Ready check for both fighters, `P1 ↔ P2` side swap, Fighter ↔ Spectator seat switching, and host-as-spectator support to run matches for two other players.
-  - Spectators can join both from match start and mid-match.
-- **Rollback Netcode Tuned for WiFi & Unstable Links:**
-  - Low-bandwidth transport keeping smooth 60 FPS video and audio even under WiFi jitter or packet loss.
+  - Spectators can join from match start or mid-match without causing hitches for the two fighters.
+- **Upgraded Rollback Netcode for WiFi & Long-Distance / Unstable Links:**
+  - More responsive inputs and smoother opponent motion under jitter, packet loss, or asymmetric latency; improved two-way delay consensus with automatic delay reduction during pauses when the link stabilizes.
+  - Deduplicated, smoother audio during rollbacks.
   - **Auto** / **Manual** Rollback settings with inline help (`?`), plus a live network HUD via **`Delete`** (Ping, Jitter, Loss, Rollback, Bandwidth `KB/s`).
+  - *(Note: Both fighters and spectators must update to `v0.3.1-lan` to join the same LAN room.)*
 - **Complete Offline Modes 1:1:** Full `ARCADE` (including Stage 9 / Red Time), `VS`, `STORY`, `SURVIVAL`, `TIME ATTACK`, `WATCH`, and `CUSTOM → PRACTICE` (with COM Practice).
-- **Low-End PC Optimizations & 2-Tab `F1` Window (`RENDER` + `CONTROLS`):** Live graphics presets (`LOW-END (POTATO)`, `BALANCED (DEFAULT)`, `HIGH (HD 2X)`) saved to `br2_settings.ini`, 14-button remapping saved to `br2_keymap.ini`, `9` key `500 FPS` fast-forward, `Alt + Enter` fullscreen, and fixed mouse cursor offset on high-DPI laptops (`125%–200%`).
+- **Low-End PC Optimizations & 2-Tab `F1` Window (`RENDER` + `CONTROLS`):** Live graphics presets (`LOW-END (POTATO)`, `BALANCED (DEFAULT)`, `HIGH (HD 2X)`) saved to `br2_settings.ini`, 14-button remapping saved to `br2_keymap.ini`, `9` key `500 FPS` fast-forward, `Alt + Enter` fullscreen, and high-DPI laptop support (`125%–200%`).
 - **No Memory Card Required:** All 11 fighters, default audio levels, and P1/P2 combat controls work out of the box (optional `.mcr` save files next to `br2_app.exe` or inside `Save/` are still supported).
 
 ---
 
 ## 🚀 Quick Start
 
-1. Download **`br2-reborn-v0.3.0-lan-win64.zip`** from **[Releases](../../releases)**.
+1. Download **`br2-reborn-v0.3.1-lan-win64.zip`** from **[Releases](../../releases)**.
 2. Extract it to any folder (e.g., `D:\BR2-Reborn\`).
-3. Place your **`BR2RIP.bin`** (EU `SLES_017.22`) **next to `br2_app.exe`** (or inside `CD\BR2RIP.bin`).
+3. Place your **`BR2RIP.bin`** (EU) **next to `br2_app.exe`** (or inside `CD\BR2RIP.bin`).
    ```text
    BR2-Reborn/
    ├── br2_app.exe

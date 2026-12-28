@@ -2,33 +2,35 @@
 
 > 🌐 **Ngôn ngữ:** **Tiếng Việt** | [English](README.en.md)
 
-Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC native (đồ họa HD + PGXP, không cần giả lập ePSXe), tái hiện hành vi 1:1 theo bản EU (`SLES_017.22`) mà cộng đồng đang chơi.
+Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC native (đồ họa HD + PGXP, không cần giả lập ePSXe), tái hiện hành vi 1:1 theo bản EU mà cộng đồng đang chơi.
 
-> **Lưu ý bản quyền (BYO-Disc):** Kho phát hành này **chỉ chứa tệp thực thi client (`br2_app.exe`)** — **không** đính kèm file đĩa game (`BR2RIP.bin`), ảnh BIOS hay tài sản có bản quyền. Người chơi tự cung cấp tệp đĩa `BR2RIP.bin` (bản EU `SLES_017.22`) hợp lệ của mình.
+> **Lưu ý bản quyền (BYO-Disc):** Kho phát hành này **chỉ chứa tệp thực thi client (`br2_app.exe`)** — **không** đính kèm file đĩa game (`BR2RIP.bin`), ảnh BIOS hay tài sản có bản quyền. Người chơi tự cung cấp tệp đĩa `BR2RIP.bin` (bản EU) hợp lệ của mình.
 
 ---
 
-## 🎮 Tính Năng Hiện Có (`v0.3.0-lan`)
+## 🎮 Tính Năng Hiện Có (`v0.3.1-lan`)
 
-- **Launcher mới tích hợp gọn trong 1 file `br2_app.exe`:** Mở thẳng Launcher để tự kiểm tra đĩa `BR2RIP.bin`, xem Hướng dẫn chơi, mở Cài đặt (`F1`) và chọn nhanh chế độ Offline hoặc Đấu LAN ngay trước khi vào trận.
+- **Launcher gọn nhẹ tích hợp trong 1 file `br2_app.exe`:** Mở thẳng Launcher (không còn cửa sổ dòng lệnh đen), tự động bỏ qua intro/splash để vào thẳng Main Menu nhanh hơn (vẫn giữ câu hô *"BLOODY ROAR TWO!"*, tùy chọn bật/tắt trong `F1` → `SKIP INTRO`), hỗ trợ nút **Maximize (`□`)**, kéo viền đổi kích thước và 5 mốc cửa sổ `4:3` (`800×600` đến `1600×1200`) trong `F1`.
 - **Chế độ Đấu LAN 2P nội bộ + Khán giả trực tiếp:**
   - Tạo phòng, tự động quét phòng trong mạng LAN hoặc kết nối trực tiếp bằng IP (tùy chỉnh cổng mạng, mặc định `47220`).
   - Xác nhận sẵn sàng cả 2 đấu thủ, đổi bên `P1 ↔ P2`, đổi ghế Đấu thủ ↔ Khán giả và cho phép Chủ phòng ngồi làm Khán giả tổ chức kèo cho 2 người khác đánh.
-  - Hỗ trợ Khán giả vào xem từ đầu trận lẫn vào xem giữa trận.
-- **Mạng Rollback tối ưu mượt qua WiFi & mạng yếu:**
-  - Giữ nhịp 60 FPS ổn định, mượt hình/tiếng kể cả khi WiFi dao động hoặc rớt gói; giảm mạnh băng thông truyền tải.
+  - Hỗ trợ Khán giả vào xem từ đầu trận lẫn vào xem giữa trận mà không làm khựng hai đấu thủ.
+- **Mạng Rollback nâng cấp cho WiFi & đường truyền xa/yếu:**
+  - Phản hồi phím chắc tay hơn, giảm giật hình đối thủ khi có jitter, mất gói hoặc độ trễ hai chiều không đều; tự động đồng thuận và tự hạ độ trễ ở điểm nghỉ khi mạng ổn định lại.
+  - Khử trùng và làm mượt âm thanh khi xảy ra rollback.
   - Hỗ trợ thiết lập Rollback 2 chế độ **Tự động** / **Chỉnh tay** kèm nút giải thích (`?`), cùng thanh thông số mạng phím **`Delete`** (Ping, Jitter, Loss, Rollback, Băng thông `KB/s`).
+  - *(Lưu ý: Cả 2 người chơi và khán giả cần dùng cùng phiên bản `v0.3.1-lan` để vào phòng cùng nhau.)*
 - **Trọn bộ chế độ Offline 1:1:** Đầy đủ `ARCADE` (gồm cả Stage 9 / Red Time), `VS`, `STORY`, `SURVIVAL`, `TIME ATTACK`, `WATCH` và `CUSTOM → PRACTICE` (hỗ trợ COM Practice).
-- **Tối ưu cho máy cấu hình thấp & Cửa sổ `F1` 2 tab (`RENDER` + `CONTROLS`):** Chỉnh đồ họa áp dụng sống với 3 preset (`LOW-END (POTATO)`, `BALANCED (DEFAULT)`, `HIGH (HD 2X)`) lưu tại `br2_settings.ini`, gán lại 14 nút lưu tại `br2_keymap.ini`, phím `9` tua nhanh `500 FPS`, `Alt + Enter` toàn màn hình và sửa lỗi lệch chuột trên laptop DPI `125%–200%`.
+- **Tối ưu cho máy cấu hình thấp & Cửa sổ `F1` 2 tab (`RENDER` + `CONTROLS`):** Chỉnh đồ họa áp dụng sống với 3 preset (`LOW-END (POTATO)`, `BALANCED (DEFAULT)`, `HIGH (HD 2X)`) lưu tại `br2_settings.ini`, gán lại 14 nút lưu tại `br2_keymap.ini`, phím `9` tua nhanh `500 FPS`, `Alt + Enter` toàn màn hình và hỗ trợ DPI `125%–200%`.
 - **Không cần file Save (`.mcr`):** Mở sẵn toàn bộ 11 võ sĩ, âm lượng mặc định và bảng nút chiến đấu cho cả P1 & P2 (vẫn hỗ trợ `.mcr` tùy chọn đặt cạnh `.exe` hoặc trong `Save/`).
 
 ---
 
 ## 🚀 Hướng Dẫn Cài Đặt & Chơi
 
-1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.3.0-lan-win64.zip`**.
+1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.3.1-lan-win64.zip`**.
 2. Giải nén ra một thư mục bất kỳ (ví dụ `D:\BR2-Reborn\`).
-3. Copy tệp đĩa **`BR2RIP.bin`** (bản EU `SLES_017.22`) đặt **ngay cạnh `br2_app.exe`** (hoặc bên trong thư mục `CD\BR2RIP.bin`).
+3. Copy tệp đĩa **`BR2RIP.bin`** (bản EU) đặt **ngay cạnh `br2_app.exe`** (hoặc bên trong thư mục `CD\BR2RIP.bin`).
    ```text
    BR2-Reborn/
    ├── br2_app.exe
