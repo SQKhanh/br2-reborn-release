@@ -8,12 +8,18 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (HD 
 
 ---
 
-## 🎮 Current Features (`v0.3.2-lan`)
+## 🎮 Current Features (`v0.3.3-lan`)
+
+- **Out-of-the-Box Windows 10 / 11 (64-bit) Compatibility:**
+  - Fixed missing `VCRUNTIME140.dll` errors on clean Windows installs (no *Microsoft Visual C++ Redistributable* required).
+  - Improved compatibility on low-end PCs, older integrated GPUs, and systems without full GPU drivers: automatic Microsoft WARP software fallback defaulting to lightweight `SOFT 1:1` for 60 FPS, plus runtime MSAA 4× capability detection.
+  - Clear startup error dialogs with automatic `br2_error.log` capture on fatal errors, and `%WINDIR%\Fonts` detection for non-`C:` Windows installs.
+  - *(System Requirements: officially supports **Windows 10 / Windows 11 (64-bit)**; Windows 7 / XP are not supported.)*
 
 - **Direct LAN & Internet Play (IP / Domain / DDNS) Over a Single Port (`47220 TCP+UDP`):**
   - Direct **IP / Domain** join supports DDNS hostnames and raw IPs (defaults to `:47220` when omitted, prefers IPv4).
   - Combines **Lobby + 1v1 Match + Spectators (pre-match & mid-match)** on **one single port `47220 (TCP+UDP)`** on the host router — no extra spectator port forwarding needed.
-  - Displays `v0.3.2-lan · NET v8` at the bottom-right of the Launcher and automatically blocks mismatched versions to prevent desyncs.
+  - Displays `v0.3.3-lan · NET v8` at the bottom-right of the Launcher and remains 100% network-compatible with `v0.3.2-lan`.
   - Improved LAN discovery on multi-NIC / Wi-Fi / virtual-adapter PCs, shows the host's real LAN IP with a quick **Copy** button, and remembers player name, IP/Domain, room name, and port in `br2_launcher.ini`.
 - **2P LAN / Direct Versus + Live Spectators:**
   - Ready check for both fighters, `P1 ↔ P2` side swap, Fighter ↔ Spectator seat switching, and host-as-spectator support to run matches for two other players.
@@ -21,7 +27,7 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (HD 
 - **Upgraded Rollback Netcode & Full P1 / P2 Symmetry:**
   - Responsive inputs under jitter/packet loss, two-way delay consensus with automatic delay recovery during pauses, deduplicated rollback audio, **Auto** / **Manual** Rollback settings (`?`), and live network HUD via **`Delete`** (Ping, Jitter, Loss, Rollback, `KB/s`).
   - Full P1 / P2 symmetry fixes across `ARCADE` (including Red Time & simultaneous 2P select), `SURVIVAL`, `CUSTOM → ALL MEMBERS`, `Here Comes A Challenger` / `Continue`, Mirror Match alternate colors, and rollback sync across `OPTIONS` / `CUSTOM` / `SELECT`.
-  - *(Note: All fighters and spectators must use `v0.3.2-lan` (`NET v8`) to join the same room.)*
+  - *(Note: All fighters and spectators must use a `NET v8` release (`v0.3.2-lan` or `v0.3.3-lan`) to join the same room.)*
 - **Integrated Single-File Launcher & Complete Offline Modes 1:1:**
   - Clean GUI launch (no black console window), automatic intro/splash skip (keeps *"BLOODY ROAR TWO!"*; toggleable via `F1` → `SKIP INTRO`), **Maximize (`□`)** on Launcher & Game windows, resizable Launcher, and 5 `4:3` presets (`800×600` to `1600×1200`).
   - Full `ARCADE` (including Stage 9 / Red Time), `VS`, `STORY`, `SURVIVAL`, `TIME ATTACK`, `WATCH`, and `CUSTOM → PRACTICE` (with COM Practice).
@@ -32,7 +38,7 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (HD 
 
 ## 🚀 Quick Start
 
-1. Download **`br2-reborn-v0.3.2-lan-win64.zip`** from **[Releases](../../releases)**.
+1. Download **`br2-reborn-v0.3.3-lan-win64.zip`** from **[Releases](../../releases)**.
 2. Extract it to any folder (e.g., `D:\BR2-Reborn\`).
 3. Place your **`BR2RIP.bin`** (EU) **next to `br2_app.exe`** (or inside `CD\BR2RIP.bin`).
    ```text
