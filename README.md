@@ -8,19 +8,23 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ---
 
-## 🎮 Tính Năng Hiện Có (`v0.3.1-lan`)
+## 🎮 Tính Năng Hiện Có (`v0.3.2-lan`)
 
-- **Launcher gọn nhẹ tích hợp trong 1 file `br2_app.exe`:** Mở thẳng Launcher (không còn cửa sổ dòng lệnh đen), tự động bỏ qua intro/splash để vào thẳng Main Menu nhanh hơn (vẫn giữ câu hô *"BLOODY ROAR TWO!"*, tùy chọn bật/tắt trong `F1` → `SKIP INTRO`), hỗ trợ nút **Maximize (`□`)**, kéo viền đổi kích thước và 5 mốc cửa sổ `4:3` (`800×600` đến `1600×1200`) trong `F1`.
+- **Kết nối LAN & Internet trực tiếp (IP / Domain / DDNS) chỉ cần mở ĐÚNG 1 cổng duy nhất (`47220 TCP+UDP`):**
+  - Tab **VÀO IP / DOMAIN** hỗ trợ nhập trực tiếp IP hoặc tên miền DDNS (tự mặc định cổng `:47220` nếu bỏ trống, ưu tiên IPv4).
+  - Gộp trọn **Phòng chờ + Đấu 1v1 + Khán giả (từ đầu lẫn vào xem giữa trận)** qua đúng **1 cổng duy nhất `47220 (TCP+UDP)`** trên router Chủ phòng — không cần mở thêm cổng phụ.
+  - Tự động kiểm tra phiên bản (`v0.3.2-lan · NET v8` hiển thị ở góc phải dưới Launcher) và chặn vào nhầm phòng khác phiên bản để tránh lệch đồng bộ.
+  - Quét phòng LAN ổn định trên máy có nhiều card mạng / Wi-Fi / card mạng ảo; hiển thị IP LAN thật của máy kèm nút **Sao chép** nhanh; tự nhớ tên người chơi, IP/Domain, tên phòng và cổng trong `br2_launcher.ini`.
 - **Chế độ Đấu LAN 2P nội bộ + Khán giả trực tiếp:**
-  - Tạo phòng, tự động quét phòng trong mạng LAN hoặc kết nối trực tiếp bằng IP (tùy chỉnh cổng mạng, mặc định `47220`).
   - Xác nhận sẵn sàng cả 2 đấu thủ, đổi bên `P1 ↔ P2`, đổi ghế Đấu thủ ↔ Khán giả và cho phép Chủ phòng ngồi làm Khán giả tổ chức kèo cho 2 người khác đánh.
-  - Hỗ trợ Khán giả vào xem từ đầu trận lẫn vào xem giữa trận mà không làm khựng hai đấu thủ.
-- **Mạng Rollback nâng cấp cho WiFi & đường truyền xa/yếu:**
-  - Phản hồi phím chắc tay hơn, giảm giật hình đối thủ khi có jitter, mất gói hoặc độ trễ hai chiều không đều; tự động đồng thuận và tự hạ độ trễ ở điểm nghỉ khi mạng ổn định lại.
-  - Khử trùng và làm mượt âm thanh khi xảy ra rollback.
-  - Hỗ trợ thiết lập Rollback 2 chế độ **Tự động** / **Chỉnh tay** kèm nút giải thích (`?`), cùng thanh thông số mạng phím **`Delete`** (Ping, Jitter, Loss, Rollback, Băng thông `KB/s`).
-  - *(Lưu ý: Cả 2 người chơi và khán giả cần dùng cùng phiên bản `v0.3.1-lan` để vào phòng cùng nhau.)*
-- **Trọn bộ chế độ Offline 1:1:** Đầy đủ `ARCADE` (gồm cả Stage 9 / Red Time), `VS`, `STORY`, `SURVIVAL`, `TIME ATTACK`, `WATCH` và `CUSTOM → PRACTICE` (hỗ trợ COM Practice).
+  - Sửa triệt để lỗi Khán giả vào xem giữa trận bị ngắt kết nối; hiển thị thông báo Tiếng Việt rõ ràng khi mạng gặp sự cố.
+- **Mạng Rollback nâng cấp & Đối xứng P1 / P2 chuẩn PS1 gốc:**
+  - Phản hồi phím chắc tay, tự động đồng thuận và tự hạ độ trễ khi đường truyền ổn định, khử trùng/làm mượt âm thanh khi rollback, hỗ trợ chế độ **Tự động** / **Chỉnh tay** (`?`) và thanh thông số mạng phím **`Delete`** (Ping, Jitter, Loss, Rollback, `KB/s`).
+  - Sửa trọn bộ đối xứng P1 / P2 trong `ARCADE` (kể cả Red Time & 2P cùng chọn), `SURVIVAL`, `CUSTOM → ALL MEMBERS`, `Here Comes A Challenger` / `Continue`, đổi màu áo Mirror Match và đồng bộ rollback qua các màn `OPTIONS` / `CUSTOM` / `SELECT`.
+  - *(Lưu ý: Tất cả đấu thủ và Khán giả cần dùng cùng bản `v0.3.2-lan` (`NET v8`) để vào chung phòng.)*
+- **Launcher gọn nhẹ & Trọn bộ chế độ Offline 1:1:**
+  - Mở thẳng Launcher (không còn cửa sổ dòng lệnh đen), tự động bỏ qua intro/splash (vẫn giữ câu hô *"BLOODY ROAR TWO!"*, tùy chọn trong `F1` → `SKIP INTRO`), hỗ trợ nút **Maximize (`□`)**, kéo viền đổi kích thước và 5 mốc cửa sổ `4:3` (`800×600` đến `1600×1200`).
+  - Đầy đủ `ARCADE` (gồm Stage 9 / Red Time), `VS`, `STORY`, `SURVIVAL`, `TIME ATTACK`, `WATCH` và `CUSTOM → PRACTICE` (hỗ trợ COM Practice).
 - **Tối ưu cho máy cấu hình thấp & Cửa sổ `F1` 2 tab (`RENDER` + `CONTROLS`):** Chỉnh đồ họa áp dụng sống với 3 preset (`LOW-END (POTATO)`, `BALANCED (DEFAULT)`, `HIGH (HD 2X)`) lưu tại `br2_settings.ini`, gán lại 14 nút lưu tại `br2_keymap.ini`, phím `9` tua nhanh `500 FPS`, `Alt + Enter` toàn màn hình và hỗ trợ DPI `125%–200%`.
 - **Không cần file Save (`.mcr`):** Mở sẵn toàn bộ 11 võ sĩ, âm lượng mặc định và bảng nút chiến đấu cho cả P1 & P2 (vẫn hỗ trợ `.mcr` tùy chọn đặt cạnh `.exe` hoặc trong `Save/`).
 
@@ -28,7 +32,7 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ## 🚀 Hướng Dẫn Cài Đặt & Chơi
 
-1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.3.1-lan-win64.zip`**.
+1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.3.2-lan-win64.zip`**.
 2. Giải nén ra một thư mục bất kỳ (ví dụ `D:\BR2-Reborn\`).
 3. Copy tệp đĩa **`BR2RIP.bin`** (bản EU) đặt **ngay cạnh `br2_app.exe`** (hoặc bên trong thư mục `CD\BR2RIP.bin`).
    ```text
@@ -36,7 +40,7 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
    ├── br2_app.exe
    └── BR2RIP.bin          (hoặc CD/BR2RIP.bin)
    ```
-4. Chạy **`br2_app.exe`** để mở Launcher, chọn chế độ **Offline** hoặc **Đấu LAN** để vào chơi.
+4. Chạy **`br2_app.exe`** để mở Launcher, chọn chế độ **Offline**, **Đấu LAN** hoặc **Vào IP / Domain** để chơi.
 
 ---
 
@@ -56,7 +60,7 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 | **START** | `P` | Tạm dừng / Mở `PRACTICE MENU` |
 | **SELECT** | `O` | Reset trạng thái trong `PRACTICE` |
 | **Cấu hình đồ họa & phím** | `F1` | Mở cửa sổ 2 tab `RENDER` + `CONTROLS` |
-| **Thanh thông số mạng** | `Delete` | Bật/tắt Ping, Jitter, Loss, Rollback, `KB/s` (LAN) |
+| **Thanh thông số mạng** | `Delete` | Bật/tắt Ping, Jitter, Loss, Rollback, `KB/s` (LAN/Net) |
 | **Tua nhanh (Fast-Forward)** | `9` | Bật/tắt tua nhanh (mặc định `500 FPS`, Offline) |
 | **Toàn màn hình** | `Alt + Enter` | Chuyển đổi cửa sổ / Fullscreen |
 
@@ -64,6 +68,6 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ## ⭐ Ủng Hộ & Báo Lỗi
 
-- Nếu bạn thấy dự án thú vị, hãy để lại **1 Star ⭐** cho repo để tiếp thêm động lực cho các bản cập nhật tiếp theo (**Online Internet**, **Gamepad/XInput**)!
-- **Hoan nghênh mở Issue báo lỗi:** Nếu gặp crash, lệch hiển thị, lỗi mạng LAN/Rollback, lỗi âm thanh hay hiệu năng trên máy yếu, hãy mở **[Issue](../../issues)** kèm mô tả chi tiết (cấu hình máy, bước tái hiện, ảnh chụp màn hình nếu có).
+- Nếu bạn thấy dự án thú vị, hãy để lại **1 Star ⭐** cho repo để tiếp thêm động lực cho các bản cập nhật tiếp theo!
+- **Hoan nghênh mở Issue báo lỗi:** Nếu gặp crash, lệch hiển thị, lỗi mạng LAN/Internet/Rollback, lỗi âm thanh hay hiệu năng trên máy yếu, hãy mở **[Issue](../../issues)** kèm mô tả chi tiết (cấu hình máy, bước tái hiện, ảnh chụp màn hình nếu có).
 - **Lưu ý:** Repo này chỉ phát hành binary và tiếp nhận **Issue / góp ý** (đóng nguồn, không nhận Pull Request).

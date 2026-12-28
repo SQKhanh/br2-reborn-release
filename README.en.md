@@ -8,19 +8,23 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (HD 
 
 ---
 
-## 🎮 Current Features (`v0.3.1-lan`)
+## 🎮 Current Features (`v0.3.2-lan`)
 
-- **Integrated Single-File Launcher (`br2_app.exe`):** Clean GUI launch (no black console window), automatic intro/splash skip straight to the Main Menu (keeps the *"BLOODY ROAR TWO!"* callout; toggleable via `F1` → `SKIP INTRO`), **Maximize (`□`)** button on both Launcher and Game windows, resizable Launcher borders, and 5 `4:3` window presets (`800×600` to `1600×1200`) in `F1`.
-- **2P LAN Versus + Live Spectators:**
-  - Host a room, auto-discover LAN rooms, or connect directly by IP with customizable port (default `47220`).
+- **Direct LAN & Internet Play (IP / Domain / DDNS) Over a Single Port (`47220 TCP+UDP`):**
+  - Direct **IP / Domain** join supports DDNS hostnames and raw IPs (defaults to `:47220` when omitted, prefers IPv4).
+  - Combines **Lobby + 1v1 Match + Spectators (pre-match & mid-match)** on **one single port `47220 (TCP+UDP)`** on the host router — no extra spectator port forwarding needed.
+  - Displays `v0.3.2-lan · NET v8` at the bottom-right of the Launcher and automatically blocks mismatched versions to prevent desyncs.
+  - Improved LAN discovery on multi-NIC / Wi-Fi / virtual-adapter PCs, shows the host's real LAN IP with a quick **Copy** button, and remembers player name, IP/Domain, room name, and port in `br2_launcher.ini`.
+- **2P LAN / Direct Versus + Live Spectators:**
   - Ready check for both fighters, `P1 ↔ P2` side swap, Fighter ↔ Spectator seat switching, and host-as-spectator support to run matches for two other players.
-  - Spectators can join from match start or mid-match without causing hitches for the two fighters.
-- **Upgraded Rollback Netcode for WiFi & Long-Distance / Unstable Links:**
-  - More responsive inputs and smoother opponent motion under jitter, packet loss, or asymmetric latency; improved two-way delay consensus with automatic delay reduction during pauses when the link stabilizes.
-  - Deduplicated, smoother audio during rollbacks.
-  - **Auto** / **Manual** Rollback settings with inline help (`?`), plus a live network HUD via **`Delete`** (Ping, Jitter, Loss, Rollback, Bandwidth `KB/s`).
-  - *(Note: Both fighters and spectators must update to `v0.3.1-lan` to join the same LAN room.)*
-- **Complete Offline Modes 1:1:** Full `ARCADE` (including Stage 9 / Red Time), `VS`, `STORY`, `SURVIVAL`, `TIME ATTACK`, `WATCH`, and `CUSTOM → PRACTICE` (with COM Practice).
+  - Fixed mid-match spectator disconnects and improved connection error messages.
+- **Upgraded Rollback Netcode & Full P1 / P2 Symmetry:**
+  - Responsive inputs under jitter/packet loss, two-way delay consensus with automatic delay recovery during pauses, deduplicated rollback audio, **Auto** / **Manual** Rollback settings (`?`), and live network HUD via **`Delete`** (Ping, Jitter, Loss, Rollback, `KB/s`).
+  - Full P1 / P2 symmetry fixes across `ARCADE` (including Red Time & simultaneous 2P select), `SURVIVAL`, `CUSTOM → ALL MEMBERS`, `Here Comes A Challenger` / `Continue`, Mirror Match alternate colors, and rollback sync across `OPTIONS` / `CUSTOM` / `SELECT`.
+  - *(Note: All fighters and spectators must use `v0.3.2-lan` (`NET v8`) to join the same room.)*
+- **Integrated Single-File Launcher & Complete Offline Modes 1:1:**
+  - Clean GUI launch (no black console window), automatic intro/splash skip (keeps *"BLOODY ROAR TWO!"*; toggleable via `F1` → `SKIP INTRO`), **Maximize (`□`)** on Launcher & Game windows, resizable Launcher, and 5 `4:3` presets (`800×600` to `1600×1200`).
+  - Full `ARCADE` (including Stage 9 / Red Time), `VS`, `STORY`, `SURVIVAL`, `TIME ATTACK`, `WATCH`, and `CUSTOM → PRACTICE` (with COM Practice).
 - **Low-End PC Optimizations & 2-Tab `F1` Window (`RENDER` + `CONTROLS`):** Live graphics presets (`LOW-END (POTATO)`, `BALANCED (DEFAULT)`, `HIGH (HD 2X)`) saved to `br2_settings.ini`, 14-button remapping saved to `br2_keymap.ini`, `9` key `500 FPS` fast-forward, `Alt + Enter` fullscreen, and high-DPI laptop support (`125%–200%`).
 - **No Memory Card Required:** All 11 fighters, default audio levels, and P1/P2 combat controls work out of the box (optional `.mcr` save files next to `br2_app.exe` or inside `Save/` are still supported).
 
@@ -28,7 +32,7 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (HD 
 
 ## 🚀 Quick Start
 
-1. Download **`br2-reborn-v0.3.1-lan-win64.zip`** from **[Releases](../../releases)**.
+1. Download **`br2-reborn-v0.3.2-lan-win64.zip`** from **[Releases](../../releases)**.
 2. Extract it to any folder (e.g., `D:\BR2-Reborn\`).
 3. Place your **`BR2RIP.bin`** (EU) **next to `br2_app.exe`** (or inside `CD\BR2RIP.bin`).
    ```text
@@ -36,7 +40,7 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (HD 
    ├── br2_app.exe
    └── BR2RIP.bin          (or CD/BR2RIP.bin)
    ```
-4. Launch **`br2_app.exe`** to open the Launcher and jump into Offline or LAN Play.
+4. Launch **`br2_app.exe`** to open the Launcher and jump into Offline, LAN, or Direct IP / Domain play.
 
 ---
 
@@ -56,7 +60,7 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (HD 
 | **START** | `P` | Pause / Open `PRACTICE MENU` |
 | **SELECT** | `O` | Reset Practice state |
 | **Render & Key Config** | `F1` | Open 2-tab `RENDER` + `CONTROLS` window |
-| **Network HUD** | `Delete` | Toggle Ping, Jitter, Loss, Rollback, `KB/s` (LAN) |
+| **Network HUD** | `Delete` | Toggle Ping, Jitter, Loss, Rollback, `KB/s` (LAN/Net) |
 | **Fast-Forward** | `9` | Toggle fast-forward (`500 FPS` default, Offline) |
 | **Fullscreen** | `Alt + Enter` | Toggle Windowed / Fullscreen |
 
@@ -64,6 +68,6 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (HD 
 
 ## ⭐ Support & Bug Reports
 
-- If you enjoy the project, please leave a **Star ⭐** to support upcoming updates (**Online Internet Play**, **Gamepad/XInput**)!
-- **Issues Welcome:** If you hit a crash, visual glitch, LAN/Rollback issue, audio bug, or low-end performance problem, please open an **[Issue](../../issues)** with reproduction steps and system info.
+- If you enjoy the project, please leave a **Star ⭐** to support upcoming updates!
+- **Issues Welcome:** If you hit a crash, visual glitch, LAN/Internet/Rollback issue, audio bug, or low-end performance problem, please open an **[Issue](../../issues)** with reproduction steps and system info.
 - **Note:** This repository is binary-only (closed source) and **welcomes Issues only (no Pull Requests)**.
