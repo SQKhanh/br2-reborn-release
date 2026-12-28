@@ -8,7 +8,13 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (HD 
 
 ---
 
-## 🎮 Current Features (`v0.3.7-lan`)
+## 🎮 Current Features (`v0.4.0-online`)
+
+- **`03 ONLINE` Mode — Official Vietnam Server (`br2.khanhdz.id.vn`):**
+  - Connects automatically to the official server `br2.khanhdz.id.vn` (with a **Switch Server** option), requiring **no account registration** and **no router port forwarding**.
+  - Flexible Online Rooms: create Public, Private, or Password-protected rooms; share via **6-character Room Codes**; full `P1` / `P2` / Spectator seats (pre-match & mid-match), automatic Host transfer on leave, Host Kick, and **4 Quick-Chat buttons** (*"Sẵn sàng đi!"*, *"Chờ 1 phút"*, *"Đổi ghế nhé"*, *"GG!"*).
+  - **Smart Hybrid Networking + IP Protection:** Automatically prioritizes direct P2P (IPv6/IPv4) for lowest latency, falls back to Relay automatically, and runs dual paths under jitter to reduce packet loss; includes a **`Hide IP`** toggle routing 100% through Relay. Press **`Delete`** in-match to view the active route (`P2P6` / `P2P4` / `DUAL` / `RELAY`).
+  - Fixed long status notifications overflowing the right side of the Launcher.
 
 - **Direct Cross-Network Play via IPv6 & Compact `BR2-...` Invite Codes:**
   - Hosting a single room supports both **Local LAN (WiFi/LAN)** and **Internet (IPv6 / IPv4)** simultaneously on one port (`47220 TCP+UDP`) for 1v1 matches and spectators (pre-match & mid-match).
@@ -44,7 +50,7 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (HD 
 - **Direct LAN & Internet Play (IP / Domain / DDNS) Over a Single Port (`47220 TCP+UDP`):**
   - Direct **IP / Domain** join supports DDNS hostnames and raw IPs (defaults to `:47220` when omitted, prefers IPv4).
   - Combines **Lobby + 1v1 Match + Spectators (pre-match & mid-match)** on **one single port `47220 (TCP+UDP)`** on the host router — no extra spectator port forwarding needed.
-  - Displays `v0.3.7-lan · NET v9` at the bottom-right of the Launcher and stays compatible with `v0.3.6-lan` over LAN/IPv4 (updating both sides to `v0.3.7-lan` is recommended for IPv6 and `BR2-...` Invite Codes).
+  - Displays `v0.4.0-online · NET v9` at the bottom-right of the Launcher and stays 100% compatible with `v0.3.6-lan` / `v0.3.7-lan` in **LAN / Direct** mode.
   - Improved LAN discovery on multi-NIC / Wi-Fi / virtual-adapter PCs, shows the host's real LAN IP with a quick **Copy** button, and remembers player name, IP/Domain, room name, and port in `br2_launcher.ini`.
 - **2P LAN / Direct Versus + Live Spectators:**
   - Ready check for both fighters, `P1 ↔ P2` side swap, Fighter ↔ Spectator seat switching, and host-as-spectator support to run matches for two other players.
@@ -52,7 +58,7 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (HD 
 - **Upgraded Rollback Netcode & Full P1 / P2 Symmetry:**
   - Responsive inputs under jitter/packet loss, two-way delay consensus with automatic delay recovery during pauses, deduplicated rollback audio, **Auto** / **Manual** Rollback settings (`?`), and live network HUD via **`Delete`** (Ping, Jitter, Loss, Rollback, `KB/s`).
   - Full P1 / P2 symmetry fixes across `ARCADE` (including Red Time & simultaneous 2P select), `SURVIVAL`, `CUSTOM → ALL MEMBERS`, `Here Comes A Challenger` / `Continue`, Mirror Match alternate colors, and rollback sync across `OPTIONS` / `CUSTOM` / `SELECT`.
-  - *(Note: Uses **`NET v9`**, compatible with `v0.3.6-lan` over LAN/IPv4; updating to **`v0.3.7-lan`** is recommended for IPv6 & `BR2-...` Invite Codes.)*
+  - *(Note: **LAN / Direct** mode keeps **`NET v9`** compatibility with `v0.3.6-lan` / `v0.3.7-lan`; update to **`v0.4.0-online`** to play `03 ONLINE` via the official server.)*
 - **Integrated Single-File Launcher & Complete Offline Modes 1:1:**
   - Clean GUI launch (no black console window), automatic intro/splash skip (keeps *"BLOODY ROAR TWO!"*; toggleable via `F1` → `SKIP INTRO`), **Maximize (`□`)** on Launcher & Game windows, resizable Launcher, and 5 `4:3` presets (`800×600` to `1600×1200`).
   - Full `ARCADE` (including Stage 9 / Red Time), `VS`, `STORY`, `SURVIVAL`, `TIME ATTACK`, `WATCH`, and `CUSTOM → PRACTICE` (with COM Practice).
@@ -63,7 +69,7 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (HD 
 
 ## 🚀 Quick Start
 
-1. Download **`br2-reborn-v0.3.7-lan-win64.zip`** from **[Releases](../../releases)**.
+1. Download **`br2-reborn-v0.4.0-online-win64.zip`** from **[Releases](../../releases)**.
 2. Extract it to any folder (e.g., `D:\BR2-Reborn\`).
 3. Place your **`BR2RIP.bin`** (EU) **next to `br2_app.exe`** (or inside `CD\BR2RIP.bin`).
    ```text
@@ -71,7 +77,7 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (HD 
    ├── br2_app.exe
    └── BR2RIP.bin          (or CD/BR2RIP.bin)
    ```
-4. Launch **`br2_app.exe`** to open the Launcher and jump into Offline, LAN, or Direct IP / Domain play.
+4. Launch **`br2_app.exe`** to open the Launcher and jump into Offline, LAN / Direct, or `03 ONLINE` play.
 
 ---
 
