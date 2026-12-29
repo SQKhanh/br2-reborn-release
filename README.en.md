@@ -10,6 +10,7 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (HD 
 
 ## 🎮 Current Features (`v0.5.2-online`)
 
+- **1-Click Auto-Updater (`update.bat`):** Double-click `update.bat` next to `br2_app.exe` to automatically check, download, verify, and update to the latest release while preserving `BR2RIP.bin`, `.ini` settings, `Save\`, and `replays\`. (Users on older versions can also download [`update.bat`](update.bat) directly and place it next to `br2_app.exe`.)
 - **Host Spectating & 1-Click Tournament Referee Controls (LAN / Direct & Online):**
   - The Host can click **Move to Spectator** directly on their fighter card to let two other players battle in the same room (LAN / Direct stays on one single port `47220` with no extra port forwarding; fixed early spectators getting stuck on the waiting screen).
   - 1-click Host controls to assign spectators to open fighter seats (**Set P1** / **Set P2**), plus a **STOP MATCH** button next to **WATCH MATCH** to return everyone to the lobby without kicking anyone.
@@ -102,6 +103,7 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (HD 
    └── BR2RIP.bin          (or CD/BR2RIP.bin)
    ```
 4. Launch **`br2_app.exe`** to open the Launcher and jump into Offline, LAN / Direct, `03 ONLINE`, or `04 REPLAY`.
+5. Whenever a new release is out, double-click **`update.bat`** next to `br2_app.exe` to update automatically without losing your disc, settings, or replays.
 
 ---
 

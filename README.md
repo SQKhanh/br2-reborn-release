@@ -10,6 +10,7 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ## 🎮 Tính Năng Hiện Có (`v0.5.2-online`)
 
+- **Tự động cập nhật 1-click với `update.bat`:** Chỉ cần bấm đúp `update.bat` ngay cạnh `br2_app.exe` để tự kiểm tra, tải và cập nhật lên phiên bản mới nhất mà vẫn giữ nguyên 100% `BR2RIP.bin`, cài đặt `.ini`, `Save\` và `replays\`. (Người dùng các bản cũ hơn có thể tải riêng [`update.bat`](update.bat) đặt cạnh `br2_app.exe` rồi chạy.)
 - **Chủ phòng ngồi xem trận & Thao tác Trọng tài 1-click (LAN / Trực tiếp & Online):**
   - Chủ phòng có thể bấm **Xuống Khán giả** ngay trên thẻ ghế đấu của mình để 2 người khác thi đấu trong cùng phòng (LAN / Trực tiếp chạy gọn trên đúng 1 cổng `47220` duy nhất, không cần mở thêm cổng; sửa lỗi khán giả vào sớm bị đứng ở màn hình chờ).
   - Chủ phòng 1-click xếp khán giả lên ghế đấu trống (**Lên P1** / **Lên P2**), và có nút **DỪNG TRẬN** ngay cạnh **VÀO XEM TRẬN** để dừng ván đấu về phòng chờ mà không đuổi ai.
@@ -102,6 +103,7 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
    └── BR2RIP.bin          (hoặc CD/BR2RIP.bin)
    ```
 4. Chạy **`br2_app.exe`** để mở Launcher, chọn chế độ **Offline**, **Đấu LAN / Trực tiếp**, **03 ONLINE** hoặc **04 REPLAY** để xem lại trận đấu.
+5. Khi có bản mới, chỉ cần bấm đúp **`update.bat`** ngay cạnh `br2_app.exe` để tự động cập nhật (giữ nguyên toàn bộ đĩa game, cấu hình và Replay).
 
 ---
 
