@@ -8,7 +8,12 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (cri
 
 ---
 
-## 🎮 Current Features (`v0.7.1-online`)
+## 🎮 Current Features (`v0.7.2-online`)
+
+- **Launcher CPU/RAM Optimization (`~0.0%` Idle), Built-In 1-Click Auto-Updater & Sharper Larger Fonts:**
+  - Eliminated the `17–19%` CPU usage in Launcher when idle, minimized, or running on legacy GPUs — now drops to **`~0.0%` CPU** with lower RAM usage.
+  - **Seamless In-Launcher 1-Click Updater:** Update directly from the new-version banner, version-mismatch dialog, or by clicking the bottom-right version label (`v0.7.2-online · NET v14`) — automatically downloads, verifies, replaces `br2_app.exe`, and relaunches while preserving 100% of your disc image, bindings, Replays, language, and chat history (`update.bat` remains included as fallback).
+  - Larger, bolder, crisper fonts across Lobby, Room, `F3` Chat Companion, `F1` Settings, Replay bar, `?` shortcut sheet, Input Display, `Room ▾` menu, and Chat Toasts, plus smoother spectator/room network relay.
 
 - **Fixed Chat Toast FPS Drop & Perfected Live Hot-Swap (Online & LAN):**
   - Eliminated the `60 FPS` → `~30 FPS` drop whenever room chat toasts or seat-swap invites appear in-match, keeping a locked `60 FPS`.
@@ -147,7 +152,7 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (cri
 
 ## 🚀 Quick Start
 
-1. Download **`br2-reborn-v0.7.1-online-win64.zip`** from **[Releases](../../releases)**.
+1. Download **`br2-reborn-v0.7.2-online-win64.zip`** from **[Releases](../../releases)**.
 2. Extract it to any folder (e.g., `D:\BR2-Reborn\`).
 3. Place your EU **`.bin`** game disc image **next to `br2_app.exe`** (or inside `CD\`).
    ```text

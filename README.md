@@ -8,7 +8,12 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ---
 
-## 🎮 Tính Năng Hiện Có (`v0.7.1-online`)
+## 🎮 Tính Năng Hiện Có (`v0.7.2-online`)
+
+- **Tối ưu CPU & RAM Launcher (`~0.0%` khi nghỉ), Tự cập nhật 1-Click trong Launcher & Nâng cỡ chữ sắc nét:**
+  - Khắc phục triệt để tình trạng Launcher tốn `17–19%` CPU khi đứng im, thu nhỏ xuống thanh tác vụ hoặc chạy trên GPU đời cũ — nay hạ về **`~0.0%` CPU** và tối ưu RAM.
+  - **Tự cập nhật 1-Click khép kín ngay trong Launcher:** Bấm trực tiếp từ Banner báo bản mới, hộp thoại lệch phiên bản hoặc nhãn phiên bản góc dưới bên phải Launcher (`v0.7.2-online · NET v14`) để tự tải, xác thực và cập nhật êm mượt mà vẫn giữ nguyên 100% đĩa game, cài đặt, Replay, ngôn ngữ và lịch sử chat (vẫn giữ `update.bat` dự phòng).
+  - Nâng cỡ chữ to, đậm và sắc nét hơn trên toàn bộ Sảnh, Phòng chờ, cửa sổ Chat (`F3`), Cài đặt (`F1`), Replay, Input Display, menu `Phòng ▾` và Chat Toast nổi; tinh chỉnh luồng relay khán giả/phòng mạng ổn định hơn.
 
 - **Vá tụt FPS khi hiện tin nhắn nổi (Chat Toast) & Hoàn thiện Đổi ghế nóng (Online & LAN):**
   - Loại bỏ tình trạng tụt từ `60 FPS` xuống `~30 FPS` mỗi khi có tin nhắn chat phòng hoặc lời mời đổi ghế xuất hiện trong trận, giữ khung hình mượt đều `60 FPS` ổn định.
@@ -147,7 +152,7 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ## 🚀 Hướng Dẫn Cài Đặt & Chơi
 
-1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.7.1-online-win64.zip`**.
+1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.7.2-online-win64.zip`**.
 2. Giải nén ra một thư mục bất kỳ (ví dụ `D:\BR2-Reborn\`).
 3. Copy tệp đĩa game **`.bin`** (bản EU) đặt **ngay cạnh `br2_app.exe`** (hoặc bên trong thư mục `CD\`).
    ```text
