@@ -8,7 +8,16 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ---
 
-## 🎮 Tính Năng Hiện Có (`v0.5.1-online`)
+## 🎮 Tính Năng Hiện Có (`v0.5.2-online`)
+
+- **Chủ phòng ngồi xem trận & Thao tác Trọng tài 1-click (LAN / Trực tiếp & Online):**
+  - Chủ phòng có thể bấm **Xuống Khán giả** ngay trên thẻ ghế đấu của mình để 2 người khác thi đấu trong cùng phòng (LAN / Trực tiếp chạy gọn trên đúng 1 cổng `47220` duy nhất, không cần mở thêm cổng; sửa lỗi khán giả vào sớm bị đứng ở màn hình chờ).
+  - Chủ phòng 1-click xếp khán giả lên ghế đấu trống (**Lên P1** / **Lên P2**), và có nút **DỪNG TRẬN** ngay cạnh **VÀO XEM TRẬN** để dừng ván đấu về phòng chờ mà không đuổi ai.
+  - Danh sách phòng Online hiển thị rõ nhãn **TRỐNG 0/2** khi phòng chưa có người ngồi ghế đấu.
+- **Vá triệt để phím `F1` & Hộp thoại cập nhật phiên bản rõ ràng:**
+  - Bấm `F1` 1 lần mở ngay cửa sổ Cài đặt, không còn lỗi tự đóng hoặc nhấp nháy khi giữ phím (ổn định cả ngoài Launcher lẫn trong trận).
+  - Tự động hiện hộp thoại lớn căn giữa khi phiên bản giữa người chơi với Server Online hoặc Chủ phòng LAN không khớp, so sánh rõ phiên bản hiện tại và yêu cầu kèm nút **Tải bản mới & Thoát game**.
+  - Hiển thị thông báo bảo trì Server Online ngay trong trận và ngoài sảnh; các trận đang kết nối trực tiếp (P2P) tiếp tục đánh mượt không bị ngắt khi Server bảo trì.
 
 - **Nâng cấp giao thức mạng `NET v10` — Tối ưu P2P & Relay:**
   - **Chọn tuyến P2P / Relay thông minh theo chất lượng thật:** liên tục đo độ trễ, độ rung và mất gói riêng biệt giữa kết nối trực tiếp (P2P) và máy chủ trung chuyển (Relay) trong trận; tự động chuyển sang tuyến nhanh và êm hơn khi đường truyền nhà mạng gặp sự cố (có ngưỡng chống nhảy tuyến giữa combo).
@@ -65,7 +74,7 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 - **Kết nối LAN & Internet trực tiếp (IP / Domain / DDNS) chỉ cần mở ĐÚNG 1 cổng duy nhất (`47220 TCP+UDP`):**
   - Tab **VÀO IP / DOMAIN** hỗ trợ nhập trực tiếp IP hoặc tên miền DDNS (tự mặc định cổng `:47220` nếu bỏ trống, ưu tiên IPv4).
   - Gộp trọn **Phòng chờ + Đấu 1v1 + Khán giả (từ đầu lẫn vào xem giữa trận)** qua đúng **1 cổng duy nhất `47220 (TCP+UDP)`** trên router Chủ phòng — không cần mở thêm cổng phụ.
-  - Tự động kiểm tra phiên bản (`v0.5.1-online · NET v10` hiển thị ở góc phải dưới Launcher); mọi người chơi cần cập nhật cùng **`v0.5.1-online` (`NET v10`)** để ghép phòng Online & LAN.
+  - Tự động kiểm tra phiên bản (`v0.5.2-online · NET v11` hiển thị ở góc phải dưới Launcher); mọi người chơi cần cập nhật cùng **`v0.5.2-online` (`NET v11`)** để ghép phòng Online & LAN.
   - Quét phòng LAN ổn định trên máy có nhiều card mạng / Wi-Fi / card mạng ảo; hiển thị IP LAN thật của máy kèm nút **Sao chép** nhanh; tự nhớ tên người chơi, IP/Domain, tên phòng và cổng trong `br2_launcher.ini`.
 - **Chế độ Đấu LAN 2P nội bộ + Khán giả trực tiếp:**
   - Xác nhận sẵn sàng cả 2 đấu thủ, đổi bên `P1 ↔ P2`, đổi ghế Đấu thủ ↔ Khán giả và cho phép Chủ phòng ngồi làm Khán giả tổ chức kèo cho 2 người khác đánh.
@@ -73,7 +82,7 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 - **Mạng Rollback nâng cấp & Đối xứng P1 / P2 chuẩn PS1 gốc:**
   - Phản hồi phím chắc tay, tự động đồng thuận và tự hạ độ trễ khi đường truyền ổn định, khử trùng/làm mượt âm thanh khi rollback, hỗ trợ chế độ **Tự động** / **Chỉnh tay** (`?`) và thanh thông số mạng phím **`Delete`** (Ping, Jitter, Loss, Rollback, `KB/s`).
   - Sửa trọn bộ đối xứng P1 / P2 trong `ARCADE` (kể cả Red Time & 2P cùng chọn), `SURVIVAL`, `CUSTOM → ALL MEMBERS`, `Here Comes A Challenger` / `Continue`, đổi màu áo Mirror Match và đồng bộ rollback qua các màn `OPTIONS` / `CUSTOM` / `SELECT`.
-  - *(Lưu ý: Giao thức mạng đã nâng lên **`NET v10`** — mọi người chơi cần cập nhật lên **`v0.5.1-online`** để ghép phòng Online & LAN; các tệp Replay `.br2rep` từ `v0.5.0` vẫn mở xem 100%.)*
+  - *(Lưu ý: Giao thức mạng đã nâng lên **`NET v11`** — mọi người chơi cần cập nhật lên **`v0.5.2-online`** để ghép phòng Online & LAN; các tệp Replay `.br2rep` đã ghi ở phiên bản trước vẫn mở xem 100%.)*
 - **Launcher gọn nhẹ & Trọn bộ chế độ Offline 1:1:**
   - Mở thẳng Launcher (không còn cửa sổ dòng lệnh đen), tự động bỏ qua intro/splash (vẫn giữ câu hô *"BLOODY ROAR TWO!"*, tùy chọn trong `F1` → `SKIP INTRO`), hỗ trợ nút **Maximize (`□`)**, kéo viền đổi kích thước và 5 mốc cửa sổ `4:3` (`800×600` đến `1600×1200`).
   - Đầy đủ `ARCADE` (gồm Stage 9 / Red Time), `VS`, `STORY`, `SURVIVAL`, `TIME ATTACK`, `WATCH` và `CUSTOM → PRACTICE` (hỗ trợ COM Practice).
@@ -84,7 +93,7 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ## 🚀 Hướng Dẫn Cài Đặt & Chơi
 
-1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.5.1-online-win64.zip`**.
+1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.5.2-online-win64.zip`**.
 2. Giải nén ra một thư mục bất kỳ (ví dụ `D:\BR2-Reborn\`).
 3. Copy tệp đĩa **`BR2RIP.bin`** (bản EU) đặt **ngay cạnh `br2_app.exe`** (hoặc bên trong thư mục `CD\BR2RIP.bin`).
    ```text
