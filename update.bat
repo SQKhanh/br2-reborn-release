@@ -4,7 +4,7 @@ chcp 65001 >nul
 title Bloody Roar 2 Reborn - Tự Động Cập Nhật
 set "BR2_APP_DIR=%~dp0"
 set "BR2_SELF_BAT=%~f0"
-powershell.exe -NoProfile -ExecutionPolicy Bypass -Command "$raw = [System.IO.File]::ReadAllText($env:BR2_SELF_BAT, [System.Text.UTF8Encoding]::new($false)); $marker = '#___PS_UPDATER_BEGIN___'; $idx = $raw.IndexOf($marker); if ($idx -lt 0) { Write-Host 'Lỗi: Tệp update.bat bị hỏng.'; exit 1 }; $code = $raw.Substring($idx + $marker.Length); & ([ScriptBlock]::Create($code))"
+powershell.exe -NoProfile -ExecutionPolicy Bypass -Command "$raw = [System.IO.File]::ReadAllText($env:BR2_SELF_BAT, [System.Text.UTF8Encoding]::new($false)); $marker = '#___PS_UPDATER_BEGIN___'; $idx = $raw.LastIndexOf($marker); if ($idx -lt 0) { Write-Host 'Lỗi: Tệp update.bat bị hỏng.'; exit 1 }; $code = $raw.Substring($idx + $marker.Length); & ([ScriptBlock]::Create($code))"
 set "RC=%ERRORLEVEL%"
 if exist "%~dp0update.bat.new" (
   start "" /b cmd /c "ping -n 2 127.0.0.1 >nul & move /y \"%~dp0update.bat.new\" \"%~f0\" >nul 2>&1"
