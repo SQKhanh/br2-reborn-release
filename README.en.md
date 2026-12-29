@@ -8,7 +8,17 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (HD 
 
 ---
 
-## 🎮 Current Features (`v0.5.3-online`)
+## 🎮 Current Features (`v0.5.4-online`)
+
+- **Responsive Full-Viewport Launcher & Flexible `Layout` Controls:**
+  - Scales cleanly from `800×638` up to `1080p` with draggable column/row splitters (`↔ / ↕`) and a top-bar **`Layout`** menu (Chat placement, full-width / `1320px` centered mode, `UI Scale 90%–125%`, 1-click reset).
+- **3-Tab Online Lobby (`SERVER | LOBBY & CHAT | MY ROOM`) & Lobby/Room Chat:**
+  - Browse the lobby and chat while keeping your active room (with a *Keeping Room* banner, unread red dot, and `Esc` to return to lobby without leaving), plus a server browser with favorites.
+  - Online Lobby & Room Chat (Online + LAN): local lobby history, scroll lock with `↓ N new` jump button, right-click menu (`@ Mention`, `Local Mute`), auto anti-spam, and 4 quick-chat buttons.
+- **5.5× Lighter Mid-Match Spectating/Reconnect, Personal `CONTROLLER CONFIG.` & Smooth Long-Replay Scrubbing:**
+  - Cuts mid-match state sync payload from `~1.72 MB` down to `~307 KB` using local `BR2RIP.bin` assets plus delta sync.
+  - Saves personal P1/P2 `CONTROLLER CONFIG.` edits made during Online/LAN `PAUSE` without overwriting the opponent's config.
+  - Smooth seeking on 30–60 minute replays: non-blocking spinner + progress bar + ETA + 60 FPS live preview while dragging + `Esc` (or on-screen button) to stop seeking immediately.
 
 - **Completely Rebuilt `F1` Settings Window (Launcher Theme):**
   - Crisp, high-contrast typography matching the Launcher's red/gold style, resizable borders + Maximize button + saved window size/position, showing all 14 Keyboard & Gamepad bindings at once without scrolling.
@@ -82,7 +92,7 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (HD 
 - **Direct LAN & Internet Play (IP / Domain / DDNS) Over a Single Port (`47220 TCP+UDP`):**
   - Direct **IP / Domain** join supports DDNS hostnames and raw IPs (defaults to `:47220` when omitted, prefers IPv4).
   - Combines **Lobby + 1v1 Match + Spectators (pre-match & mid-match)** on **one single port `47220 (TCP+UDP)`** on the host router — no extra spectator port forwarding needed.
-  - Displays `v0.5.3-online · NET v12 / ONLINE v4` at the bottom-right of the Launcher; all players must update to **`v0.5.3-online`** (or run `update.bat`) for Online & LAN rooms.
+  - Displays `v0.5.4-online · NET v13 / ONLINE v5` at the bottom-right of the Launcher; all players must update to **`v0.5.4-online`** (or run `update.bat`) for Online & LAN rooms.
   - Improved LAN discovery on multi-NIC / Wi-Fi / virtual-adapter PCs, shows the host's real LAN IP with a quick **Copy** button, and remembers player name, IP/Domain, room name, and port in `br2_launcher.ini`.
 - **2P LAN / Direct Versus + Live Spectators:**
   - Ready check for both fighters, `P1 ↔ P2` side swap, Fighter ↔ Spectator seat switching, and host-as-spectator support to run matches for two other players.
@@ -90,7 +100,7 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (HD 
 - **Upgraded Rollback Netcode & Full P1 / P2 Symmetry:**
   - Responsive inputs under jitter/packet loss, two-way delay consensus with automatic delay recovery during pauses, deduplicated rollback audio, **Auto** / **Manual** Rollback settings (`?`), and live network HUD via **`Delete`** (Ping, Jitter, Loss, Rollback, `KB/s`).
   - Full P1 / P2 symmetry fixes across `ARCADE` (including Red Time & simultaneous 2P select), `SURVIVAL`, `CUSTOM → ALL MEMBERS`, `Here Comes A Challenger` / `Continue`, Mirror Match alternate colors, and rollback sync across `OPTIONS` / `CUSTOM` / `SELECT`.
-  - *(Note: Protocol upgraded to **`NET v12 / ONLINE v4`** for desync-free ruleset & per-player combo button sync — existing users can simply run `update.bat` to upgrade; earlier `.br2rep` replays remain 100% playable.)*
+  - *(Note: Protocol upgraded to **`NET v13 / ONLINE v5`** — run `update.bat` or download the latest zip to play on `br2.khanhdz.id.vn:47230`; earlier `.br2rep` replays remain 100% playable.)*
 - **Integrated Single-File Launcher & Complete Offline Modes 1:1:**
   - Clean GUI launch (no black console window), automatic intro/splash skip (keeps *"BLOODY ROAR TWO!"*; toggleable via `F1` → `SKIP INTRO`), **Maximize (`□`)** on Launcher & Game windows, resizable Launcher, and 5 `4:3` presets (`800×600` to `1600×1200`).
   - Full `ARCADE` (including Stage 9 / Red Time), `VS`, `STORY`, `SURVIVAL`, `TIME ATTACK`, `WATCH`, and `CUSTOM → PRACTICE` (with COM Practice).
@@ -101,7 +111,7 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (HD 
 
 ## 🚀 Quick Start
 
-1. Download **`br2-reborn-v0.5.3-online-win64.zip`** from **[Releases](../../releases)**.
+1. Download **`br2-reborn-v0.5.4-online-win64.zip`** from **[Releases](../../releases)**.
 2. Extract it to any folder (e.g., `D:\BR2-Reborn\`).
 3. Place your **`BR2RIP.bin`** (EU) **next to `br2_app.exe`** (or inside `CD\BR2RIP.bin`).
    ```text
