@@ -7,29 +7,41 @@ set "BR2_SELF_BAT=%~f0"
 powershell.exe -NoProfile -ExecutionPolicy Bypass -Command "$raw = [System.IO.File]::ReadAllText($env:BR2_SELF_BAT, [System.Text.UTF8Encoding]::new($false)); $marker = '#___PS_UPDATER_BEGIN___'; $idx = $raw.LastIndexOf($marker); if ($idx -lt 0) { Write-Host 'Lỗi: Tệp update.bat bị hỏng.'; exit 1 }; $code = $raw.Substring($idx + $marker.Length); & ([ScriptBlock]::Create($code))"
 set "RC=%ERRORLEVEL%"
 if exist "%~dp0update.bat.new" (
-  start "" /b cmd /c "ping -n 2 127.0.0.1 >nul & move /y \"%~dp0update.bat.new\" \"%~f0\" >nul 2>&1"
+  set "BR2_NEW_BAT=%~dp0update.bat.new"
+  start "" /b powershell.exe -NoProfile -WindowStyle Hidden -Command "Start-Sleep -Milliseconds 800; Move-Item -LiteralPath $env:BR2_NEW_BAT -Destination $env:BR2_SELF_BAT -Force"
 )
 exit /b %RC%
 #___PS_UPDATER_BEGIN___
 $ErrorActionPreference = 'Stop'
+$ProgressPreference = 'SilentlyContinue'
 [Console]::OutputEncoding = [System.Text.UTF8Encoding]::new($false)
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 
 $Repo = 'SQKhanh/br2-reborn-release'
 $ApiUrl = "https://api.github.com/repos/$Repo/releases/latest"
 $LatestWebUrl = "https://github.com/$Repo/releases/latest"
-$AppDir = $env:BR2_APP_DIR.TrimEnd('\')
+$AppDir = $env:BR2_APP_DIR
+if ($AppDir.Length -gt 3) { $AppDir = $AppDir.TrimEnd('\') }
 $SelfBat = $env:BR2_SELF_BAT
 $TargetExe = Join-Path $AppDir 'br2_app.exe'
 $BackupExe = Join-Path $AppDir 'br2_app.exe.bak'
 $TargetReadme = Join-Path $AppDir 'README.txt'
 $NoPrompt = ($env:BR2_UPDATER_NO_PROMPT -eq '1')
 $ForceFallback = ($env:BR2_UPDATER_FORCE_FALLBACK -eq '1')
+$script:TempDir = $null
+
+function Cleanup-Temp {
+    if ($script:TempDir -and (Test-Path -LiteralPath $script:TempDir)) {
+        Remove-Item -LiteralPath $script:TempDir -Recurse -Force -ErrorAction SilentlyContinue
+        $script:TempDir = $null
+    }
+}
 
 function Wait-Exit([int]$Code, [bool]$AskLaunch = $false) {
+    Cleanup-Temp
     if ($NoPrompt) { exit $Code }
     Write-Host ''
-    if ($AskLaunch -and (Test-Path $TargetExe)) {
+    if ($AskLaunch -and (Test-Path -LiteralPath $TargetExe)) {
         $ans = Read-Host 'Bạn có muốn mở br2_app.exe ngay bây giờ không? (Y/N)'
         if ($ans -match '^(y|Y|c|C)$') {
             Start-Process -FilePath $TargetExe -WorkingDirectory $AppDir
@@ -41,7 +53,7 @@ function Wait-Exit([int]$Code, [bool]$AskLaunch = $false) {
 }
 
 function Get-Sha256([string]$Path) {
-    return (Get-FileHash -Algorithm SHA256 -Path $Path).Hash.ToUpperInvariant()
+    return (Get-FileHash -Algorithm SHA256 -LiteralPath $Path).Hash.ToUpperInvariant()
 }
 
 function Resolve-LatestRelease {
@@ -138,12 +150,11 @@ Write-Host '============================================================' -Foreg
 Write-Host "[*] Thư mục game: $AppDir"
 Write-Host '[*] Đang kiểm tra phiên bản mới nhất trên GitHub...'
 
-$tempDir = $null
 try {
     $info = Resolve-LatestRelease
     Write-Host "[*] Phiên bản mới nhất: $($info.Tag) (kênh: $($info.Source))" -ForegroundColor Green
 
-    if ((Test-Path $TargetExe) -and $info.ExpectedSha) {
+    if ((Test-Path -LiteralPath $TargetExe) -and $info.ExpectedSha) {
         $curSha = Get-Sha256 $TargetExe
         if ($curSha -eq $info.ExpectedSha) {
             Write-Host "[OK] Bạn đang dùng phiên bản mới nhất ($($info.Tag)), không cần cập nhật!" -ForegroundColor Green
@@ -152,23 +163,23 @@ try {
     }
 
     $rand = [System.Guid]::NewGuid().ToString('N').Substring(0, 8)
-    $tempDir = Join-Path $env:TEMP "br2_reborn_update_$rand"
-    $zipPath = Join-Path $tempDir 'release.zip'
-    $extractDir = Join-Path $tempDir 'extract'
+    $script:TempDir = Join-Path $env:TEMP "br2_reborn_update_$rand"
+    $zipPath = Join-Path $script:TempDir 'release.zip'
+    $extractDir = Join-Path $script:TempDir 'extract'
     New-Item -ItemType Directory -Force -Path $extractDir | Out-Null
 
     Write-Host "[*] Đang tải gói cập nhật $($info.Tag)..."
     Invoke-WebRequest -Uri $info.ZipUrl -OutFile $zipPath -Headers @{ 'User-Agent' = 'BR2-Reborn-Updater' } -UseBasicParsing -TimeoutSec 120
 
     Write-Host '[*] Đang giải nén và kiểm tra tính toàn vẹn tệp...'
-    Expand-Archive -Path $zipPath -DestinationPath $extractDir -Force
+    Expand-Archive -LiteralPath $zipPath -DestinationPath $extractDir -Force
 
     $newExe = Join-Path $extractDir 'br2_app.exe'
-    if (-not (Test-Path $newExe)) {
+    if (-not (Test-Path -LiteralPath $newExe)) {
         throw 'Gói cập nhật không chứa br2_app.exe.'
     }
 
-    $newExeInfo = Get-Item $newExe
+    $newExeInfo = Get-Item -LiteralPath $newExe
     if ($newExeInfo.Length -le 1048576) {
         throw "Tệp br2_app.exe tải về có kích thước bất thường ($($newExeInfo.Length) bytes)."
     }
@@ -185,7 +196,7 @@ try {
         throw "Sai mã kiểm tra SHA-256 của br2_app.exe! Mong đợi: $($info.ExpectedSha), thực tế: $newExeSha"
     }
 
-    if (Test-Path $TargetExe) {
+    if (Test-Path -LiteralPath $TargetExe) {
         $curSha2 = Get-Sha256 $TargetExe
         if ($curSha2 -eq $newExeSha) {
             Write-Host "[OK] Bạn đang dùng phiên bản mới nhất ($($info.Tag)), không cần cập nhật!" -ForegroundColor Green
@@ -197,37 +208,37 @@ try {
     Write-Host '[*] Đang thay thế br2_app.exe (có sao lưu & khôi phục an toàn)...'
     $hadBackup = $false
     try {
-        if (Test-Path $BackupExe) { Remove-Item -Force $BackupExe }
-        if (Test-Path $TargetExe) {
-            Move-Item -Path $TargetExe -Destination $BackupExe -Force
+        if (Test-Path -LiteralPath $BackupExe) { Remove-Item -LiteralPath $BackupExe -Force }
+        if (Test-Path -LiteralPath $TargetExe) {
+            Move-Item -LiteralPath $TargetExe -Destination $BackupExe -Force
             $hadBackup = $true
         }
-        Copy-Item -Path $newExe -Destination $TargetExe -Force
-        try { Unblock-File -Path $TargetExe -ErrorAction SilentlyContinue } catch {}
+        Copy-Item -LiteralPath $newExe -Destination $TargetExe -Force
+        try { Unblock-File -LiteralPath $TargetExe -ErrorAction SilentlyContinue } catch {}
 
         $newReadme = Join-Path $extractDir 'README.txt'
-        if (Test-Path $newReadme) {
-            Copy-Item -Path $newReadme -Destination $TargetReadme -Force
-            try { Unblock-File -Path $TargetReadme -ErrorAction SilentlyContinue } catch {}
+        if (Test-Path -LiteralPath $newReadme) {
+            Copy-Item -LiteralPath $newReadme -Destination $TargetReadme -Force
+            try { Unblock-File -LiteralPath $TargetReadme -ErrorAction SilentlyContinue } catch {}
         }
 
-        if ($hadBackup -and (Test-Path $BackupExe)) {
-            Remove-Item -Force $BackupExe
+        if ($hadBackup -and (Test-Path -LiteralPath $BackupExe)) {
+            Remove-Item -LiteralPath $BackupExe -Force
         }
     } catch {
         Write-Host '[!] Gặp lỗi khi ghi tệp mới, đang khôi phục bản cũ...' -ForegroundColor Red
-        if ($hadBackup -and (Test-Path $BackupExe)) {
-            Move-Item -Path $BackupExe -Destination $TargetExe -Force
+        if ($hadBackup -and (Test-Path -LiteralPath $BackupExe)) {
+            Move-Item -LiteralPath $BackupExe -Destination $TargetExe -Force
         }
         throw
     }
 
     $newBat = Join-Path $extractDir 'update.bat'
-    if ((Test-Path $newBat) -and (Test-Path $SelfBat)) {
+    if ((Test-Path -LiteralPath $newBat) -and (Test-Path -LiteralPath $SelfBat)) {
         if ((Get-Sha256 $newBat) -ne (Get-Sha256 $SelfBat)) {
             $pendingBat = Join-Path $AppDir 'update.bat.new'
-            Copy-Item -Path $newBat -Destination $pendingBat -Force
-            try { Unblock-File -Path $pendingBat -ErrorAction SilentlyContinue } catch {}
+            Copy-Item -LiteralPath $newBat -Destination $pendingBat -Force
+            try { Unblock-File -LiteralPath $pendingBat -ErrorAction SilentlyContinue } catch {}
             Write-Host '[*] Đã lên lịch cập nhật tự động cho chính update.bat khi thoát.' -ForegroundColor Cyan
         }
     }
@@ -241,7 +252,5 @@ try {
     Write-Host "[LỖI] Cập nhật thất bại: $($_.Exception.Message)" -ForegroundColor Red
     Wait-Exit 1 $false
 } finally {
-    if ($tempDir -and (Test-Path $tempDir)) {
-        Remove-Item -Recurse -Force -ErrorAction SilentlyContinue $tempDir
-    }
+    Cleanup-Temp
 }
