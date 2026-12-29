@@ -2,13 +2,18 @@
 
 > 🌐 **Language:** [Tiếng Việt](README.md) | **English**
 
-Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (HD rendering + PGXP, no ePSXe emulator required), reproducing 1:1 gameplay behavior of the EU release.
+Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (crisp HD rendering, no ePSXe emulator required), reproducing 1:1 gameplay behavior of the EU release.
 
-> **BYO-Disc Notice:** This repository distributes **client binaries only (`br2_app.exe`)**. No game disc images (`BR2RIP.bin`), PlayStation BIOS, or copyrighted assets are included. Users must supply their own legal `BR2RIP.bin` (EU) image.
+> **BYO-Disc Notice:** This repository distributes **client binaries only (`br2_app.exe`)**. No game disc images, PlayStation BIOS, or copyrighted assets are included. Users must supply their own legal EU game disc image.
 
 ---
 
-## 🎮 Current Features (`v0.7.0-online`)
+## 🎮 Current Features (`v0.7.1-online`)
+
+- **Fixed Chat Toast FPS Drop & Perfected Live Hot-Swap (Online & LAN):**
+  - Eliminated the `60 FPS` → `~30 FPS` drop whenever room chat toasts or seat-swap invites appear in-match, keeping a locked `60 FPS`.
+  - Fixed disconnects and reconnect prompts triggered when hot-swapping mid-match; spectators switching roles or watching live transition smoothly without the game window closing.
+  - Re-enabled **`→P1 / →P2`** buttons for the Host while spectating so the Host can step back into a fighter seat anytime.
 
 - **Multi-Language (`VI ▾ / EN ▾`) + Community Language Packs (`lang\*.ini`):**
   - Quick **`VI ▾ / EN ▾`** switcher on the Launcher top bar that hot-syncs across Launcher, `F1` Settings, `F3` Room/Chat, and in-match HUD (saved in `br2_launcher.ini`).
@@ -47,7 +52,7 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (HD 
   - Browse the lobby and chat while keeping your active room (with a *Keeping Room* banner, unread red dot, and `Esc` to return to lobby without leaving), plus a server browser with favorites.
   - Online Lobby & Room Chat (Online + LAN): local lobby history, scroll lock with `↓ N new` jump button, right-click menu (`@ Mention`, `Local Mute`), auto anti-spam, and 4 quick-chat buttons.
 - **5.5× Lighter Mid-Match Spectating/Reconnect, Personal `CONTROLLER CONFIG.` & Smooth Long-Replay Scrubbing:**
-  - Cuts mid-match state sync payload from `~1.72 MB` down to `~307 KB` using local `BR2RIP.bin` assets plus delta sync.
+  - Cuts mid-match state sync payload from `~1.72 MB` down to `~307 KB` using local disc assets plus delta sync.
   - Saves personal P1/P2 `CONTROLLER CONFIG.` edits made during Online/LAN `PAUSE` without overwriting the opponent's config.
   - Smooth seeking on 30–60 minute replays: non-blocking spinner + progress bar + ETA + 60 FPS live preview while dragging + `Esc` (or on-screen button) to stop seeking immediately.
 
@@ -58,7 +63,7 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (HD 
   - Click **Ruleset** in the Launcher for 3 quick presets (*Standard*, *High Damage 6 · 60s*, *Infinite Time ∞ · 4W*), 1-click *Damage (1–8)*, *Round Time (20s/40s/60s/90s/∞)*, *Rounds to Win (1–4)*, *Char Select (Normal / Fast)*, *Boot Mode (Main Menu / Direct VS / Direct Custom VS)*, and **Advanced `CUSTOM` Options**; room lists display ruleset tags and sync 100% across P1, P2, and Spectators.
   - Unlocked authentic 1:1 **`CONTROLLER CONFIG.`** inside `OPTIONS`, `PAUSE MENU`, and `PRACTICE MENU` (`P / K / B / G / P+K / P+K+B` across 8 buttons), persisted in `br2_config.ini` and synced per player in LAN/Online matches.
 
-- **1-Click Auto-Updater (`update.bat`):** Double-click `update.bat` next to `br2_app.exe` to automatically check, download, verify, and update to the latest release while preserving `BR2RIP.bin`, `.ini` settings, `Save\`, and `replays\`. (Users on older versions can also download [`update.bat`](update.bat) directly and place it next to `br2_app.exe`.)
+- **1-Click Auto-Updater (`update.bat`):** Double-click `update.bat` next to `br2_app.exe` to automatically check, download, verify, and update to the latest release while preserving your game disc image, `.ini` settings, `Save\`, and `replays\`. (Users on older versions can also download [`update.bat`](update.bat) directly and place it next to `br2_app.exe`.)
 - **Host Spectating & 1-Click Tournament Referee Controls (LAN / Direct & Online):**
   - The Host can click **Move to Spectator** directly on their fighter card to let two other players battle in the same room (LAN / Direct stays on one single port `47220` with no extra port forwarding; fixed early spectators getting stuck on the waiting screen).
   - 1-click Host controls to assign spectators to open fighter seats (**Set P1** / **Set P2**), plus a **STOP MATCH** button next to **WATCH MATCH** to return everyone to the lobby without kicking anyone.
@@ -123,7 +128,7 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (HD 
 - **Direct LAN & Internet Play (IP / Domain / DDNS) Over a Single Port (`47220 TCP+UDP`):**
   - Direct **IP / Domain** join supports DDNS hostnames and raw IPs (defaults to `:47220` when omitted, prefers IPv4).
   - Combines **Lobby + 1v1 Match + Spectators (pre-match & mid-match)** on **one single port `47220 (TCP+UDP)`** on the host router — no extra spectator port forwarding needed.
-  - Displays `v0.7.0-online · NET v14 / ONLINE v6` at the bottom-right of the Launcher; 100% cross-compatible with `v0.6.x` (run `update.bat` to upgrade in seconds).
+  - Displays `v0.7.1-online` at the bottom-right of the Launcher; the official Online server requires **`v0.7.1-online`** for stable hot-swaps (run `update.bat` for a 1-click update).
   - Improved LAN discovery on multi-NIC / Wi-Fi / virtual-adapter PCs, shows the host's real LAN IP with a quick **Copy** button, and remembers player name, IP/Domain, room name, and port in `br2_launcher.ini`.
 - **2P LAN / Direct Versus + Live Spectators:**
   - Ready check for both fighters, `P1 ↔ P2` side swap, Fighter ↔ Spectator seat switching, and host-as-spectator support to run matches for two other players.
@@ -131,7 +136,7 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (HD 
 - **Upgraded Rollback Netcode & Full P1 / P2 Symmetry:**
   - Responsive inputs under jitter/packet loss, two-way delay consensus with automatic delay recovery during pauses, deduplicated rollback audio, **Auto** / **Manual** Rollback settings (`?`), and live network HUD via **`Delete`** (Ping, Jitter, Loss, Rollback, `KB/s`).
   - Full P1 / P2 symmetry fixes across `ARCADE` (including Red Time & simultaneous 2P select), `SURVIVAL`, `CUSTOM → ALL MEMBERS`, `Here Comes A Challenger` / `Continue`, Mirror Match alternate colors, and rollback sync across `OPTIONS` / `CUSTOM` / `SELECT`.
-  - *(Note: Keeps **`NET v14 / ONLINE v6`** — 100% cross-compatible with `v0.6.x` and all `.br2rep` v1 replays; run `update.bat` to upgrade to `v0.7.0-online`.)*
+  - *(Note: The official Online server requires **`v0.7.1-online`** for stable live hot-swaps; run `update.bat` to upgrade in 1 click; earlier `.br2rep` replays remain 100% playable.)*
 - **Integrated Single-File Launcher & Complete Offline Modes 1:1:**
   - Clean GUI launch (no black console window), automatic intro/splash skip (keeps *"BLOODY ROAR TWO!"*; toggleable via `F1` → `SKIP INTRO`), **Maximize (`□`)** on Launcher & Game windows, resizable Launcher, and 5 `4:3` presets (`800×600` to `1600×1200`).
   - Full `ARCADE` (including Stage 9 / Red Time), `VS`, `STORY`, `SURVIVAL`, `TIME ATTACK`, `WATCH`, and `CUSTOM → PRACTICE` (with COM Practice).
@@ -142,13 +147,13 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (HD 
 
 ## 🚀 Quick Start
 
-1. Download **`br2-reborn-v0.7.0-online-win64.zip`** from **[Releases](../../releases)**.
+1. Download **`br2-reborn-v0.7.1-online-win64.zip`** from **[Releases](../../releases)**.
 2. Extract it to any folder (e.g., `D:\BR2-Reborn\`).
-3. Place your **`BR2RIP.bin`** (EU) **next to `br2_app.exe`** (or inside `CD\BR2RIP.bin`).
+3. Place your EU **`.bin`** game disc image **next to `br2_app.exe`** (or inside `CD\`).
    ```text
    BR2-Reborn/
    ├── br2_app.exe
-   └── BR2RIP.bin          (or CD/BR2RIP.bin)
+   └── <game-disc>.bin     (or inside CD/)
    ```
 4. Launch **`br2_app.exe`** to open the Launcher and jump into Offline, LAN / Direct, `03 ONLINE`, or `04 REPLAY`.
 5. Whenever a new release is out, double-click **`update.bat`** next to `br2_app.exe` to update automatically without losing your disc, settings, or replays.

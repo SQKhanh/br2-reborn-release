@@ -245,7 +245,7 @@ try {
 
     Write-Host ''
     Write-Host "[OK] Cập nhật thành công lên Bloody Roar 2 Reborn $($info.Tag)!" -ForegroundColor Green
-    Write-Host '     Toàn bộ đĩa game (BR2RIP.bin), cấu hình (.ini), Save và Replay đều được giữ nguyên.' -ForegroundColor Green
+    Write-Host '     Toàn bộ tệp đĩa game, cấu hình (.ini), Save và Replay đều được giữ nguyên.' -ForegroundColor Green
     Wait-Exit 0 $true
 } catch {
     Write-Host ''
