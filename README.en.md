@@ -8,7 +8,12 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (cri
 
 ---
 
-## 🎮 Current Features (`v0.7.7-online`)
+## 🎮 Current Features (`v0.7.8-online`)
+
+- **One-Way NAT Freeze Fix, Room-Level `Force Relay` & Spectator Stream Stability (`v0.7.8-online` · `ONLINE v8`):**
+  - **Eliminated network freezes, erratic rollbacks, and Spectator `FPS 0.0` drops on one-way NAT/firewalls:** only switches to P2P after true 2-way verification, falls back to Relay rapidly before stall thresholds, and caps retries for smooth matches.
+  - **Room-Level `Force Relay` toggle for Hosts (Online Room & `F3` Live Settings):** forces the entire room onto stable Server Relay (persisting even while Host spectates or during live `Hot-Swap`) and **takes effect immediately mid-match** without restarting.
+  - **Clearer Spectator Status & Resilient Streaming:** transitions `SYNC OK` → `WAIT` after `0.8s` and shows a brief waiting notice after `1.5s` if fighters pause on network hiccups (auto-clears on resume), with stronger live stream recovery.
 
 - **GPU-Accelerated `.mp4` Highlight Export & Launcher Window Size Fix (`v0.7.7-online`):**
   - **GPU Video Encoding for `.mp4` Export (`Auto | NVENC | AMD VCE | Intel QSV | CPU x264`):** automatically probes hardware and prioritizes GPU encoding for ultra-fast 60 FPS exports without pegging the CPU (gracefully falls back if the GPU encoder is busy, e.g. OBS), paired with nearest-keyframe seeking and parallel frame piping to FFmpeg.
@@ -174,7 +179,7 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (cri
 
 ## 🚀 Quick Start
 
-1. Download **`br2-reborn-v0.7.7-online-win64.zip`** from **[Releases](../../releases)**.
+1. Download **`br2-reborn-v0.7.8-online-win64.zip`** from **[Releases](../../releases)**.
 2. Extract it to any folder (e.g., `D:\BR2-Reborn\`).
 3. Place your EU **`.bin`** game disc image **next to `br2_app.exe`** (or inside `CD\`).
    ```text

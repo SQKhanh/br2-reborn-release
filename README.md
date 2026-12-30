@@ -8,7 +8,12 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ---
 
-## 🎮 Tính Năng Hiện Có (`v0.7.7-online`)
+## 🎮 Tính Năng Hiện Có (`v0.7.8-online`)
+
+- **Chống đứng hình NAT 1 chiều, Tùy chọn `Buộc Relay` cấp phòng & Ổn định Khán giả (`v0.7.8-online` · `ONLINE v8`):**
+  - **Sửa triệt để lỗi mạng đứng hình / `rollback lạ` / Khán giả tụt `FPS 0.0` khi gặp NAT/tường lửa 1 chiều:** chỉ chuyển sang P2P khi xác thực thông suốt 2 chiều thật, tự chuyển về Relay nhanh trước ngưỡng dừng trận và giới hạn thử lại để trận đấu luôn mượt.
+  - **Tùy chọn `Buộc Relay` cấp phòng cho Chủ phòng (Phòng chờ Online & Cài đặt nóng `F3`):** buộc toàn bộ phòng chạy qua Server Relay ổn định (áp dụng cả khi Chủ phòng ngồi xem hoặc đổi ghế nóng `Hot-Swap`), **có hiệu lực ngay lập tức giữa trận đang đánh** mà không cần tắt trận.
+  - **Cải thiện hiển thị Khán giả & độ bền luồng phát:** chuyển `SYNC OK` → `WAIT` sau `0.8s` và hiện thông báo chờ tín hiệu sau `1.5s` nếu 2 đấu thủ tạm khựng mạng (tự biến mất khi trận chạy tiếp).
 
 - **Mã hóa GPU cho Xuất Highlight `.mp4` & Vá kẹt cỡ cửa sổ Launcher (`v0.7.7-online`):**
   - **Xuất Highlight `.mp4` bằng GPU (`Tự động | NVENC | AMD VCE | Intel QSV | CPU x264`):** tự kiểm tra phần cứng thực tế và ưu tiên GPU giúp xuất 60 FPS siêu nhanh, không quá tải CPU (tự dự phòng mượt nếu GPU đang bận như khi bật OBS), kết hợp nhảy thẳng mốc trạng thái gần nhất và đẩy khung hình song song sang FFmpeg.
@@ -174,7 +179,7 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ## 🚀 Hướng Dẫn Cài Đặt & Chơi
 
-1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.7.7-online-win64.zip`**.
+1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.7.8-online-win64.zip`**.
 2. Giải nén ra một thư mục bất kỳ (ví dụ `D:\BR2-Reborn\`).
 3. Copy tệp đĩa game **`.bin`** (bản EU) đặt **ngay cạnh `br2_app.exe`** (hoặc bên trong thư mục `CD\`).
    ```text
