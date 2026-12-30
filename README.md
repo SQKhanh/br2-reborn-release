@@ -8,7 +8,12 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ---
 
-## 🎮 Tính Năng Hiện Có (`v0.7.2-online`)
+## 🎮 Tính Năng Hiện Có (`v0.7.3-online`)
+
+- **Cứng hóa Tự cập nhật 1-Click, Tự động Scale Overlay 1080p/HiDPI & Xác thực đĩa chuẩn chống Desync:**
+  - **Tự cập nhật 1-Click bền bỉ & song ngữ 100% VI/EN:** hỗ trợ hủy tải tức thì, kiểm tra toàn vẹn kích thước & cấu trúc thực thi 64-bit, tự đóng sạch Cài đặt (`F1`) trước khi thay tệp, thông báo rõ khi tệp bị khóa/thiếu quyền, tự dọn tệp tạm cũ lúc khởi động, bổ sung thanh cuộn + nút **`Chi tiết`** xem ghi chú bản mới và biểu tượng **`↻`** ở góc phải chân trang.
+  - **Tự động scale Overlay sắc nét (1080p/2K/HiDPI) & mượt hơn ở Sảnh/Phòng chờ:** toàn bộ Overlay trong game (HUD, thanh Replay, bảng `?`, menu `Phòng ▾`, Chat Toast) tự động phóng sắc nét theo độ phân giải cửa sổ; đồng bộ tức thì số khung khi kéo thanh tua Replay; đồng bộ nóng ngôn ngữ trên mọi tab `F1`; giảm vẽ lại thừa ở Sảnh Online và tối ưu bộ nhớ Phòng chờ / cửa sổ `F3`.
+  - **Xác thực đĩa game chuẩn bản EU:** tự động kiểm tra toàn vẹn tệp đĩa khi mở Launcher (báo rõ `Đĩa không hợp lệ` nếu tệp bị sửa hoặc khác bản để tránh lệch đồng bộ khi đấu mạng) và chuẩn bị sẵn nền tảng hỗ trợ đa phiên bản cho các bản tới (`v0.7.4+`).
 
 - **Tối ưu CPU & RAM Launcher (`~0.0%` khi nghỉ), Tự cập nhật 1-Click trong Launcher & Nâng cỡ chữ sắc nét:**
   - Khắc phục triệt để tình trạng Launcher tốn `17–19%` CPU khi đứng im, thu nhỏ xuống thanh tác vụ hoặc chạy trên GPU đời cũ — nay hạ về **`~0.0%` CPU** và tối ưu RAM.
@@ -152,7 +157,7 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ## 🚀 Hướng Dẫn Cài Đặt & Chơi
 
-1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.7.2-online-win64.zip`**.
+1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.7.3-online-win64.zip`**.
 2. Giải nén ra một thư mục bất kỳ (ví dụ `D:\BR2-Reborn\`).
 3. Copy tệp đĩa game **`.bin`** (bản EU) đặt **ngay cạnh `br2_app.exe`** (hoặc bên trong thư mục `CD\`).
    ```text

@@ -8,7 +8,12 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (cri
 
 ---
 
-## 🎮 Current Features (`v0.7.2-online`)
+## 🎮 Current Features (`v0.7.3-online`)
+
+- **Hardened 1-Click Auto-Updater, Auto 1080p/HiDPI Overlay Scaling & Standard Disc Integrity Verification:**
+  - **Hardened 1-Click Updater & 100% VI/EN Localization:** instant cancel during download, file size & 64-bit PE integrity checks, clean auto-close of `F1` Settings before replacing the binary, clear error dialogs for locked files or permissions, automatic cleanup of old temp files on startup, scrollable changelog with **`Details`** button, and a **`↻`** icon on the footer version button.
+  - **Auto-Scaled Crisp Overlays (1080p/2K/HiDPI) & Smoother Lobby/Room:** all in-game overlays (HUD, Replay bar, `?` cheat sheet, `Room ▾` menu, Chat Toasts) scale crisply to window resolution; instant frame counter sync while scrubbing Replay; live language hot-sync across all `F1` tabs; reduced idle redraws in Online Lobby and lower memory usage in Room / `F3` Companion.
+  - **Anti-Desync EU Disc Verification:** verifies EU game disc integrity on Launcher startup (clearly reporting invalid/modified discs to prevent online desyncs) while preparing multi-version support for upcoming releases (`v0.7.4+`).
 
 - **Launcher CPU/RAM Optimization (`~0.0%` Idle), Built-In 1-Click Auto-Updater & Sharper Larger Fonts:**
   - Eliminated the `17–19%` CPU usage in Launcher when idle, minimized, or running on legacy GPUs — now drops to **`~0.0%` CPU** with lower RAM usage.
@@ -152,7 +157,7 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (cri
 
 ## 🚀 Quick Start
 
-1. Download **`br2-reborn-v0.7.2-online-win64.zip`** from **[Releases](../../releases)**.
+1. Download **`br2-reborn-v0.7.3-online-win64.zip`** from **[Releases](../../releases)**.
 2. Extract it to any folder (e.g., `D:\BR2-Reborn\`).
 3. Place your EU **`.bin`** game disc image **next to `br2_app.exe`** (or inside `CD\`).
    ```text
