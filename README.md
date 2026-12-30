@@ -8,7 +8,11 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ---
 
-## 🎮 Tính Năng Hiện Có (`v0.7.6-online`)
+## 🎮 Tính Năng Hiện Có (`v0.7.7-online`)
+
+- **Mã hóa GPU cho Xuất Highlight `.mp4` & Vá kẹt cỡ cửa sổ Launcher (`v0.7.7-online`):**
+  - **Xuất Highlight `.mp4` bằng GPU (`Tự động | NVENC | AMD VCE | Intel QSV | CPU x264`):** tự kiểm tra phần cứng thực tế và ưu tiên GPU giúp xuất 60 FPS siêu nhanh, không quá tải CPU (tự dự phòng mượt nếu GPU đang bận như khi bật OBS), kết hợp nhảy thẳng mốc trạng thái gần nhất và đẩy khung hình song song sang FFmpeg.
+  - **Vá triệt để lỗi cửa sổ Launcher bị thu nhỏ dưới `800×600`:** khắc phục hoàn toàn tình trạng sau khi mở/ẩn cửa sổ Phòng & Chat (`F3`) trong trận rồi đóng game thì Launcher bị kẹt cỡ hẹp `460×660` hoặc sai tỉ lệ hiển thị ở mọi chế độ.
 
 - **Bản vá nóng Kiểm tra đĩa Online/LAN & Tự đồng bộ phiên Online (`v0.7.6-online`):**
   - Khắc phục triệt để lỗi kiểm tra đĩa khi vào Online & LAN (phát sinh ở `v0.7.5`), nơi góc dưới trái đã hiện xanh nhận đĩa và chơi Offline bình thường nhưng vẫn bị chặn Chat sảnh, Tạo phòng hoặc Vào phòng.
@@ -170,7 +174,7 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ## 🚀 Hướng Dẫn Cài Đặt & Chơi
 
-1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.7.6-online-win64.zip`**.
+1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.7.7-online-win64.zip`**.
 2. Giải nén ra một thư mục bất kỳ (ví dụ `D:\BR2-Reborn\`).
 3. Copy tệp đĩa game **`.bin`** (bản EU) đặt **ngay cạnh `br2_app.exe`** (hoặc bên trong thư mục `CD\`).
    ```text

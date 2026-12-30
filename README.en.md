@@ -8,7 +8,11 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (cri
 
 ---
 
-## 🎮 Current Features (`v0.7.6-online`)
+## 🎮 Current Features (`v0.7.7-online`)
+
+- **GPU-Accelerated `.mp4` Highlight Export & Launcher Window Size Fix (`v0.7.7-online`):**
+  - **GPU Video Encoding for `.mp4` Export (`Auto | NVENC | AMD VCE | Intel QSV | CPU x264`):** automatically probes hardware and prioritizes GPU encoding for ultra-fast 60 FPS exports without pegging the CPU (gracefully falls back if the GPU encoder is busy, e.g. OBS), paired with nearest-keyframe seeking and parallel frame piping to FFmpeg.
+  - **Fixed Launcher Shrinking Below `800×600`:** eliminates the issue where returning from a match after using the `F3` Room & Chat window could leave the Launcher stuck at `460×660` or mis-scaled across Offline, LAN, Online, and Replay.
 
 - **Hotfix — Online/LAN Disc Check & Instant Online Session Sync (`v0.7.6-online`):**
   - Fixed a `v0.7.5` regression where the game disc showed valid (green) and Offline worked normally, yet Lobby Chat, Create Room, and Join Room were blocked on Online/LAN.
@@ -170,7 +174,7 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (cri
 
 ## 🚀 Quick Start
 
-1. Download **`br2-reborn-v0.7.6-online-win64.zip`** from **[Releases](../../releases)**.
+1. Download **`br2-reborn-v0.7.7-online-win64.zip`** from **[Releases](../../releases)**.
 2. Extract it to any folder (e.g., `D:\BR2-Reborn\`).
 3. Place your EU **`.bin`** game disc image **next to `br2_app.exe`** (or inside `CD\`).
    ```text
