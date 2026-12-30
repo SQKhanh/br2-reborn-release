@@ -8,7 +8,11 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (cri
 
 ---
 
-## 🎮 Current Features (`v0.7.9-online`)
+## 🎮 Current Features (`v0.7.10-online`)
+
+- **Hotfix — Fighter Nameplate Positioning & Quick-Chat i18n (`v0.7.10-online`):**
+  - **Repositioned In-Match Fighter Nameplates:** tucked P1/P2 nameplates cleanly into the gap above both health bars (auto-scaled from `800×600` to `1080p` / `Wide FOV`) — never overlaps health bars, HUD, or `CHAMPION X WINS`.
+  - **Fixed i18n for 4 Online Room Quick-Chat Buttons:** clicking quick presets (`Swap seats?`, `Ready up!`, `Wait 1 min`, `GG!`, etc.) now sends text in the active language / community language pack instead of hardcoded Vietnamese.
 
 - **In-Match Quick Room Chat, Fighter Nameplates, Rock-Steady HUD & `System Hotkeys` Tab (`v0.7.9-online`):**
   - **Sliding-Window `RB` Counter & Non-Jitter HUD:** `RB` tracks the last `2s / 10s peak` (auto-drops to `0/0` on steady connections), fixed-width HUD cells prevent layout jitter, hover any HUD cell in-match for instant VI/EN tooltips, plus a new `04 · HUD & Network` guide tab.
@@ -184,7 +188,7 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (cri
 
 ## 🚀 Quick Start
 
-1. Download **`br2-reborn-v0.7.9-online-win64.zip`** from **[Releases](../../releases)**.
+1. Download **`br2-reborn-v0.7.10-online-win64.zip`** from **[Releases](../../releases)**.
 2. Extract it to any folder (e.g., `D:\BR2-Reborn\`).
 3. Place your EU **`.bin`** game disc image **next to `br2_app.exe`** (or inside `CD\`).
    ```text

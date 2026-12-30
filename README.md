@@ -8,7 +8,11 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ---
 
-## 🎮 Tính Năng Hiện Có (`v0.7.9-online`)
+## 🎮 Tính Năng Hiện Có (`v0.7.10-online`)
+
+- **Vá nóng Vị trí thẻ tên đấu thủ & Đa ngôn ngữ 4 nút Chat nhanh (`v0.7.10-online`):**
+  - **Sửa vị trí thẻ tên 2 đấu thủ trong trận:** kéo thẻ tên P1/P2 lên gọn đúng khe phía trên 2 thanh máu (tự căn tỉ lệ theo `800×600` đến `1080p` / `Wide FOV`), không che thanh máu, không chạm thanh HUD và không đè `CHAMPION X WINS`.
+  - **Sửa đa ngôn ngữ (i18n) cho 4 nút Chat nhanh trong Phòng Online:** gửi đúng nội dung theo ngôn ngữ đang chọn (Tiếng Anh / gói ngôn ngữ cộng đồng) thay vì gửi cứng Tiếng Việt.
 
 - **Chat Phòng nhanh trong trận, Thẻ tên 2 đấu thủ, HUD cố định & Tab `Phím tắt hệ thống` (`v0.7.9-online`):**
   - **Sửa bộ đếm `RB` (Rollback) & HUD cố định không co giật:** chỉ số `RB` hiển thị theo cửa sổ trượt `2 giây gần nhất / đỉnh 10 giây` (tự hạ về `0/0` khi mạng ổn định); khóa cố định bề rộng từng ô HUD; rê chuột lên từng ô HUD để xem chú thích tức thì (VI/EN); thêm Tab `04 · HUD & Mạng` trong Hướng dẫn.
@@ -184,7 +188,7 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ## 🚀 Hướng Dẫn Cài Đặt & Chơi
 
-1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.7.9-online-win64.zip`**.
+1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.7.10-online-win64.zip`**.
 2. Giải nén ra một thư mục bất kỳ (ví dụ `D:\BR2-Reborn\`).
 3. Copy tệp đĩa game **`.bin`** (bản EU) đặt **ngay cạnh `br2_app.exe`** (hoặc bên trong thư mục `CD\`).
    ```text
