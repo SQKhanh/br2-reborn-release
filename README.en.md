@@ -8,7 +8,11 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (cri
 
 ---
 
-## 🎮 Current Features (`v0.7.5-online`)
+## 🎮 Current Features (`v0.7.6-online`)
+
+- **Hotfix — Online/LAN Disc Check & Instant Online Session Sync (`v0.7.6-online`):**
+  - Fixed a `v0.7.5` regression where the game disc showed valid (green) and Offline worked normally, yet Lobby Chat, Create Room, and Join Room were blocked on Online/LAN.
+  - Automatically re-syncs the Online session as soon as background disc scanning finishes or after clicking rescan (`↻`) — no manual server switch needed.
 
 - **Major Update `NET v15 · ONLINE v7 · Replay v2` (`v0.7.5-online`):**
   - **Zero-Snapshot Fast Hot-Swap & Per-Player Input Delay:** near-instant mid-match seat swapping on Online & LAN (with automatic delta fallback); live personal **Input Delay (`Room | 0f..8f`)** tuning in `F1` without forcing your opponent's delay.
@@ -166,7 +170,7 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (cri
 
 ## 🚀 Quick Start
 
-1. Download **`br2-reborn-v0.7.5-online-win64.zip`** from **[Releases](../../releases)**.
+1. Download **`br2-reborn-v0.7.6-online-win64.zip`** from **[Releases](../../releases)**.
 2. Extract it to any folder (e.g., `D:\BR2-Reborn\`).
 3. Place your EU **`.bin`** game disc image **next to `br2_app.exe`** (or inside `CD\`).
    ```text

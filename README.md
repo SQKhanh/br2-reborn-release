@@ -8,7 +8,11 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ---
 
-## 🎮 Tính Năng Hiện Có (`v0.7.5-online`)
+## 🎮 Tính Năng Hiện Có (`v0.7.6-online`)
+
+- **Bản vá nóng Kiểm tra đĩa Online/LAN & Tự đồng bộ phiên Online (`v0.7.6-online`):**
+  - Khắc phục triệt để lỗi kiểm tra đĩa khi vào Online & LAN (phát sinh ở `v0.7.5`), nơi góc dưới trái đã hiện xanh nhận đĩa và chơi Offline bình thường nhưng vẫn bị chặn Chat sảnh, Tạo phòng hoặc Vào phòng.
+  - Tự động đồng bộ lại phiên kết nối Online ngay khi quét đĩa xong hoặc sau khi bấm quét lại (`↻`) — chat và tạo/vào phòng tức thì không cần đổi server thủ công.
 
 - **Nâng cấp lớn `NET v15 · ONLINE v7 · Replay v2` (`v0.7.5-online`):**
   - **Đổi ghế nóng siêu tốc (`Zero-Snapshot Fast Hot-Swap`) & Input Delay cá nhân:** thay người đánh tiếp sức tức thì gần như 0 độ trễ (tự dự phòng đồng bộ nền khi tụt xa); tùy chỉnh **Input Delay cá nhân (`Theo phòng | 0f..8f`)** sống ngay giữa trận trong `F1` mà không ép đối thủ.
@@ -166,7 +170,7 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ## 🚀 Hướng Dẫn Cài Đặt & Chơi
 
-1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.7.5-online-win64.zip`**.
+1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.7.6-online-win64.zip`**.
 2. Giải nén ra một thư mục bất kỳ (ví dụ `D:\BR2-Reborn\`).
 3. Copy tệp đĩa game **`.bin`** (bản EU) đặt **ngay cạnh `br2_app.exe`** (hoặc bên trong thư mục `CD\`).
    ```text
