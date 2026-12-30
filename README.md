@@ -8,7 +8,11 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ---
 
-## 🎮 Tính Năng Hiện Có (`v0.7.3-online`)
+## 🎮 Tính Năng Hiện Có (`v0.7.4-online`)
+
+- **Bản vá nóng Đổi ghế không nuốt phím (`v0.7.4-online`):**
+  - Gỡ bỏ hoàn toàn phím tắt `Y` / `N` trên banner lời mời đổi ghế nóng trong trận (tránh trùng nút `△` mặc định của P1 gây tự đồng ý giữa lúc đang bấm combo).
+  - Lời mời đổi ghế trong trận nay **chỉ xác nhận/từ chối bằng chuột** trực tiếp vào nút **`Đồng ý` / `Từ chối`** (hoặc trong cửa sổ Phòng `F3`); nếu không bấm sẽ tự hủy êm sau `15s` mà không bao giờ nuốt phím hay ngắt combo.
 
 - **Cứng hóa Tự cập nhật 1-Click, Tự động Scale Overlay 1080p/HiDPI & Xác thực đĩa chuẩn chống Desync:**
   - **Tự cập nhật 1-Click bền bỉ & song ngữ 100% VI/EN:** hỗ trợ hủy tải tức thì, kiểm tra toàn vẹn kích thước & cấu trúc thực thi 64-bit, tự đóng sạch Cài đặt (`F1`) trước khi thay tệp, thông báo rõ khi tệp bị khóa/thiếu quyền, tự dọn tệp tạm cũ lúc khởi động, bổ sung thanh cuộn + nút **`Chi tiết`** xem ghi chú bản mới và biểu tượng **`↻`** ở góc phải chân trang.
@@ -157,7 +161,7 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ## 🚀 Hướng Dẫn Cài Đặt & Chơi
 
-1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.7.3-online-win64.zip`**.
+1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.7.4-online-win64.zip`**.
 2. Giải nén ra một thư mục bất kỳ (ví dụ `D:\BR2-Reborn\`).
 3. Copy tệp đĩa game **`.bin`** (bản EU) đặt **ngay cạnh `br2_app.exe`** (hoặc bên trong thư mục `CD\`).
    ```text
