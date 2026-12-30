@@ -8,7 +8,12 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ---
 
-## 🎮 Tính Năng Hiện Có (`v0.7.8-online`)
+## 🎮 Tính Năng Hiện Có (`v0.7.9-online`)
+
+- **Chat Phòng nhanh trong trận, Thẻ tên 2 đấu thủ, HUD cố định & Tab `Phím tắt hệ thống` (`v0.7.9-online`):**
+  - **Sửa bộ đếm `RB` (Rollback) & HUD cố định không co giật:** chỉ số `RB` hiển thị theo cửa sổ trượt `2 giây gần nhất / đỉnh 10 giây` (tự hạ về `0/0` khi mạng ổn định); khóa cố định bề rộng từng ô HUD; rê chuột lên từng ô HUD để xem chú thích tức thì (VI/EN); thêm Tab `04 · HUD & Mạng` trong Hướng dẫn.
+  - **Thẻ tên 2 đấu thủ rõ nét & Chat Phòng nhanh ngay trong trận:** hiện thẻ tên P1 (đỏ) / P2 (xanh) phía trên thanh máu (Online, LAN, Khán giả, Replay; tự cập nhật khi đổi ghế nóng; bật/tắt trong `F1`); nhấn **`Enter`** để mở ô Chat Phòng trực tiếp sát đáy kèm 4 tin gần nhất (hỗ trợ EVKey/Unikey & IME, tự khóa phím đánh khi gõ, phóng to Chat Toast).
+  - **Tab 3 `Phím tắt hệ thống` trong `F1`:** tùy chỉnh tự do `F1`, `F2`, `F3`, Chat nhanh (`Enter`), Bật/tắt HUD (`Delete`), Toàn màn hình (`F11`), Tạm dừng (`0`), Tua nhanh (`9`); hỗ trợ chuột giữa/`×` xóa về `NONE` và chặn trùng cứng phím đánh P1/P2.
 
 - **Chống đứng hình NAT 1 chiều, Tùy chọn `Buộc Relay` cấp phòng & Ổn định Khán giả (`v0.7.8-online` · `ONLINE v8`):**
   - **Sửa triệt để lỗi mạng đứng hình / `rollback lạ` / Khán giả tụt `FPS 0.0` khi gặp NAT/tường lửa 1 chiều:** chỉ chuyển sang P2P khi xác thực thông suốt 2 chiều thật, tự chuyển về Relay nhanh trước ngưỡng dừng trận và giới hạn thử lại để trận đấu luôn mượt.
@@ -179,7 +184,7 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ## 🚀 Hướng Dẫn Cài Đặt & Chơi
 
-1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.7.8-online-win64.zip`**.
+1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.7.9-online-win64.zip`**.
 2. Giải nén ra một thư mục bất kỳ (ví dụ `D:\BR2-Reborn\`).
 3. Copy tệp đĩa game **`.bin`** (bản EU) đặt **ngay cạnh `br2_app.exe`** (hoặc bên trong thư mục `CD\`).
    ```text

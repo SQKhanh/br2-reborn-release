@@ -8,7 +8,12 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (cri
 
 ---
 
-## 🎮 Current Features (`v0.7.8-online`)
+## 🎮 Current Features (`v0.7.9-online`)
+
+- **In-Match Quick Room Chat, Fighter Nameplates, Rock-Steady HUD & `System Hotkeys` Tab (`v0.7.9-online`):**
+  - **Sliding-Window `RB` Counter & Non-Jitter HUD:** `RB` tracks the last `2s / 10s peak` (auto-drops to `0/0` on steady connections), fixed-width HUD cells prevent layout jitter, hover any HUD cell in-match for instant VI/EN tooltips, plus a new `04 · HUD & Network` guide tab.
+  - **Fighter Nameplates & Quick In-Match Room Chat:** crisp P1 (red) / P2 (blue) nameplates above health bars across Online, LAN, Spectator, and Replay (updates on hot-swap, toggleable in `F1`); press **`Enter`** (rebindable) to open a bottom-docked Room Chat box with the last 4 messages (IME/Vietnamese-ready, auto-locks combat keys while typing) plus larger Chat Toasts.
+  - **New `System Hotkeys` Tab (Tab 3 in `F1`):** freely rebind `F1`, `F2`, `F3`, Quick Chat (`Enter`), Toggle HUD (`Delete`), Fullscreen (`F11`), Offline Pause (`0`), and Fast-Forward (`9`), with middle-click/`×` to unbind to `NONE` and P1/P2 combat key conflict protection.
 
 - **One-Way NAT Freeze Fix, Room-Level `Force Relay` & Spectator Stream Stability (`v0.7.8-online` · `ONLINE v8`):**
   - **Eliminated network freezes, erratic rollbacks, and Spectator `FPS 0.0` drops on one-way NAT/firewalls:** only switches to P2P after true 2-way verification, falls back to Relay rapidly before stall thresholds, and caps retries for smooth matches.
@@ -179,7 +184,7 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (cri
 
 ## 🚀 Quick Start
 
-1. Download **`br2-reborn-v0.7.8-online-win64.zip`** from **[Releases](../../releases)**.
+1. Download **`br2-reborn-v0.7.9-online-win64.zip`** from **[Releases](../../releases)**.
 2. Extract it to any folder (e.g., `D:\BR2-Reborn\`).
 3. Place your EU **`.bin`** game disc image **next to `br2_app.exe`** (or inside `CD\`).
    ```text
