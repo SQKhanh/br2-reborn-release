@@ -8,7 +8,12 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ---
 
-## 🎮 Tính Năng Hiện Có (`v0.7.4-online`)
+## 🎮 Tính Năng Hiện Có (`v0.7.5-online`)
+
+- **Nâng cấp lớn `NET v15 · ONLINE v7 · Replay v2` (`v0.7.5-online`):**
+  - **Đổi ghế nóng siêu tốc (`Zero-Snapshot Fast Hot-Swap`) & Input Delay cá nhân:** thay người đánh tiếp sức tức thì gần như 0 độ trễ (tự dự phòng đồng bộ nền khi tụt xa); tùy chỉnh **Input Delay cá nhân (`Theo phòng | 0f..8f`)** sống ngay giữa trận trong `F1` mà không ép đối thủ.
+  - **Cài đặt `F1` & Companion `F3` toàn diện:** thanh trượt âm lượng `0–100%` + Mute + tự tắt tiếng khi mất focus; cấu hình **`CONTROLLER CONFIG` (Đòn trong game)** tự đồng bộ 2 chiều theo từng đấu thủ xuyên suốt ghế P2 và đổi ghế nóng; Chủ phòng chỉnh nóng giới hạn Khán giả, Công khai/Riêng tư, mật khẩu phòng và đuổi khán giả ngay trong `F3` + nút xóa lịch sử chat cục bộ; màn hình chờ mượt khi tự cập nhật 1-Click.
+  - **Xuất video Highlight `.mp4` (60 FPS) trong Replay & Sắc nét 1:1 HiDPI/4K:** bấm **`● REC`** (hoặc phím **`R`**) chọn đoạn `A–B` để xuất `.mp4` (`800×600` / `720p` / `1080p`, tích hợp tải `ffmpeg` 1-Click vào `tools\ffmpeg.exe`); Overlay & HUD sắc nét 1:1 trên 1080p/1440p/4K; gắn nhãn phiên bản trong `.br2rep`; tự cứu treo `Not Responding` khi mở Launcher (AMD Ryzen/Vega) và hỗ trợ đầy đủ đường dẫn Unicode/ký tự đặc biệt.
 
 - **Bản vá nóng Đổi ghế không nuốt phím (`v0.7.4-online`):**
   - Gỡ bỏ hoàn toàn phím tắt `Y` / `N` trên banner lời mời đổi ghế nóng trong trận (tránh trùng nút `△` mặc định của P1 gây tự đồng ý giữa lúc đang bấm combo).
@@ -161,7 +166,7 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ## 🚀 Hướng Dẫn Cài Đặt & Chơi
 
-1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.7.4-online-win64.zip`**.
+1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.7.5-online-win64.zip`**.
 2. Giải nén ra một thư mục bất kỳ (ví dụ `D:\BR2-Reborn\`).
 3. Copy tệp đĩa game **`.bin`** (bản EU) đặt **ngay cạnh `br2_app.exe`** (hoặc bên trong thư mục `CD\`).
    ```text

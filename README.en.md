@@ -8,7 +8,12 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (cri
 
 ---
 
-## 🎮 Current Features (`v0.7.4-online`)
+## 🎮 Current Features (`v0.7.5-online`)
+
+- **Major Update `NET v15 · ONLINE v7 · Replay v2` (`v0.7.5-online`):**
+  - **Zero-Snapshot Fast Hot-Swap & Per-Player Input Delay:** near-instant mid-match seat swapping on Online & LAN (with automatic delta fallback); live personal **Input Delay (`Room | 0f..8f`)** tuning in `F1` without forcing your opponent's delay.
+  - **Upgraded `F1` Settings & `F3` Companion:** `0–100%` volume slider + 5 quick presets + Mute + auto-mute on focus loss; 2-way synced **`CONTROLLER CONFIG`** per player across P2 seat & hot-swaps; live Host room settings inside `F3` (spectator cap, Public/Private, password, kick spectator, clear local chat); smooth dark progress splash for 1-Click self-updates.
+  - **In-Replay `.mp4` Highlight Exporter (60 FPS) & Crisp 1:1 HiDPI/4K Overlays:** press **`● REC`** (or **`R`**) to mark `A–B` and export H.264+AAC `.mp4` (`800×600` / `720p` / `1080p`, with built-in 1-Click `ffmpeg` download); razor-sharp 1:1 overlays on 1080p/1440p/4K; release-version tagging in `.br2rep`; startup anti-freeze watchdog (for AMD Ryzen/Vega) + full Unicode/special-character path support.
 
 - **Hotfix — No Accidental Hot-Swap Keybind Conflict (`v0.7.4-online`):**
   - Completely removed the `Y` / `N` hotkeys on the in-match seat-swap invite banner (preventing accidental acceptance mid-combo since `Y` overlaps with P1's default `△` button).
@@ -161,7 +166,7 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (cri
 
 ## 🚀 Quick Start
 
-1. Download **`br2-reborn-v0.7.4-online-win64.zip`** from **[Releases](../../releases)**.
+1. Download **`br2-reborn-v0.7.5-online-win64.zip`** from **[Releases](../../releases)**.
 2. Extract it to any folder (e.g., `D:\BR2-Reborn\`).
 3. Place your EU **`.bin`** game disc image **next to `br2_app.exe`** (or inside `CD\`).
    ```text
