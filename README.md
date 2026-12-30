@@ -8,7 +8,10 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ---
 
-## 🎮 Tính Năng Hiện Có (`v0.7.10-online`)
+## 🎮 Tính Năng Hiện Có (`v0.7.11-online`)
+
+- **Vá nóng Màn hình đen HD (GPU) trên card AMD Polaris DX12 (`v0.7.11-online`):**
+  - Khắc phục tận gốc lỗi màn hình đen ở chế độ `HD (GPU)` trên một số dòng card AMD Polaris (`RX 580 2048SP`) chạy DirectX 12: tách bộ nhớ tham số khung hình sang Root CBV độc lập, bỏ `centroid` ở chế độ `1×`, và bổ sung cơ chế tự kiểm tra khung hình thật lúc khởi động để tự động chuyển sang `Vulkan` (hoặc hạ mức an toàn) mà không ảnh hưởng máy AMD Ryzen 5 5500U.
 
 - **Vá nóng Vị trí thẻ tên đấu thủ & Đa ngôn ngữ 4 nút Chat nhanh (`v0.7.10-online`):**
   - **Sửa vị trí thẻ tên 2 đấu thủ trong trận:** kéo thẻ tên P1/P2 lên gọn đúng khe phía trên 2 thanh máu (tự căn tỉ lệ theo `800×600` đến `1080p` / `Wide FOV`), không che thanh máu, không chạm thanh HUD và không đè `CHAMPION X WINS`.
@@ -188,7 +191,7 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ## 🚀 Hướng Dẫn Cài Đặt & Chơi
 
-1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.7.10-online-win64.zip`**.
+1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.7.11-online-win64.zip`**.
 2. Giải nén ra một thư mục bất kỳ (ví dụ `D:\BR2-Reborn\`).
 3. Copy tệp đĩa game **`.bin`** (bản EU) đặt **ngay cạnh `br2_app.exe`** (hoặc bên trong thư mục `CD\`).
    ```text
