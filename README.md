@@ -8,7 +8,12 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ---
 
-## 🎮 Tính Năng Hiện Có (`v0.7.13-online`)
+## 🎮 Tính Năng Hiện Có (`v0.7.14-online`)
+
+- **Vá văng `-1073741571` khi Xuất MP4/Replay, Bật/Tắt Màn VS trong Replay & Cứng hóa Tải FFmpeg (`v0.7.14-online`):**
+  - **Sửa triệt để lỗi tự văng tràn ngăn xếp (`-1073741571`) khi xuất video MP4 & xem Replay:** tối ưu bộ nhớ ngăn xếp và chia sẻ trực tiếp thiết bị đồ họa GPU sang luồng xuất video, giảm mạnh RAM tiêu thụ.
+  - **Bật/tắt Màn chờ VS & giọng đọc tên trong Replay và Xuất MP4 (mặc định BẬT):** bấm nút **`VS`** (hoặc phím **`V`**) trên thanh Replay để xem lại đầy đủ màn VS + giọng đọc tên PS1 gốc; hộp thoại Xuất MP4 thêm tùy chọn **`Kèm Màn VS & đọc tên`**.
+  - **Cứng hóa bộ tải FFmpeg 1-Click:** hỗ trợ tự nối tiếp tải dở (`resume`), tự chuyển sang GitHub CDN dự phòng (khắc phục dứt điểm `DownloadFailed 28`), thông báo lỗi rõ ràng VI/EN và thêm nút **`Mở thư mục tools\`**.
 
 - **Tổng đại tu UI/UX Responsive, Cài đặt `F1` 4 Tab, Bỏ qua màn chờ VS (`NET v17`) & Song ngữ VI/EN 100% (`v0.7.13-online`):**
   - **UI/UX Responsive & HUD tinh gọn:** mở rộng Launcher mặc định `1120×700` (tự hạ khung Chat khi cửa sổ hẹp, hết chồng chữ ở `100%–140%`); bố trí lại Phòng chờ với nút **`Rời phòng`** viền đỏ ở thanh đáy trái; nhãn Ping tường minh (**`SRV XXms`**, **`~Relay XXms`**, **`LAN XXms`**) thang màu 4 bậc; thanh HUD trên cùng dịu mắt `55%` mặc định (rê chuột sáng `100%`, chỉnh được `35%–100%` trong `F1`).
@@ -201,7 +206,7 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ## 🚀 Hướng Dẫn Cài Đặt & Chơi
 
-1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.7.13-online-win64.zip`**.
+1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.7.14-online-win64.zip`**.
 2. Giải nén ra một thư mục bất kỳ (ví dụ `D:\BR2-Reborn\`).
 3. Copy tệp đĩa game **`.bin`** (bản EU) đặt **ngay cạnh `br2_app.exe`** (hoặc bên trong thư mục `CD\`).
    ```text

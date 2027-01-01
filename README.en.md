@@ -8,7 +8,12 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (cri
 
 ---
 
-## 🎮 Current Features (`v0.7.13-online`)
+## 🎮 Current Features (`v0.7.14-online`)
+
+- **MP4/Replay Crash Fix (`-1073741571`), Replay/MP4 VS-Screen Toggle & Hardened FFmpeg Downloader (`v0.7.14-online`):**
+  - **Eliminated stack-overflow crashes (`-1073741571`) during MP4 export and Replay playback:** optimized stack usage and shared the GPU device directly with the export worker, cutting RAM usage across Replay/Offline/MP4.
+  - **Toggleable VS Screen & Announcer Voice in Replay & MP4 Export (ON by default):** press **`VS`** (or **`V`**) on the Replay bar to restore the full PS1 VS screen & voice (or skip straight to combat without frame drift); MP4 export adds **`Include VS Screen & Voice`**.
+  - **Hardened 1-Click FFmpeg Downloader:** supports automatic download `resume` and GitHub CDN fallback (fixing `DownloadFailed 28` timeouts), clearer VI/EN error messages, and an **`Open tools\ folder`** button for manual `ffmpeg.exe` placement.
 
 - **Responsive UI/UX Overhaul, 4-Tab `F1` Settings, Instant VS-Screen Skip (`NET v17`) & 100% VI/EN Localization (`v0.7.13-online`):**
   - **Responsive UI/UX & Refined HUD:** wider `1120×700` default Launcher (auto-stacks Chat on narrow windows, zero text overlap at `100%–140%`); cleaner Room header with a prominent red-bordered **`Leave Room`** button on the bottom-left bar; explicit Ping labels (**`SRV XXms`**, **`~Relay XXms`**, **`LAN XXms`**) with unified 4-tier colors; softer `55%` default top HUD opacity (auto-brightens to `100%` on hover, configurable `35%–100%` in `F1`).
@@ -201,7 +206,7 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (cri
 
 ## 🚀 Quick Start
 
-1. Download **`br2-reborn-v0.7.13-online-win64.zip`** from **[Releases](../../releases)**.
+1. Download **`br2-reborn-v0.7.14-online-win64.zip`** from **[Releases](../../releases)**.
 2. Extract it to any folder (e.g., `D:\BR2-Reborn\`).
 3. Place your EU **`.bin`** game disc image **next to `br2_app.exe`** (or inside `CD\`).
    ```text
