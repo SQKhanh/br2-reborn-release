@@ -8,7 +8,12 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ---
 
-## 🎮 Tính Năng Hiện Có (`v0.7.12-online`)
+## 🎮 Tính Năng Hiện Có (`v0.7.13-online`)
+
+- **Tổng đại tu UI/UX Responsive, Cài đặt `F1` 4 Tab, Bỏ qua màn chờ VS (`NET v17`) & Song ngữ VI/EN 100% (`v0.7.13-online`):**
+  - **UI/UX Responsive & HUD tinh gọn:** mở rộng Launcher mặc định `1120×700` (tự hạ khung Chat khi cửa sổ hẹp, hết chồng chữ ở `100%–140%`); bố trí lại Phòng chờ với nút **`Rời phòng`** viền đỏ ở thanh đáy trái; nhãn Ping tường minh (**`SRV XXms`**, **`~Relay XXms`**, **`LAN XXms`**) thang màu 4 bậc; thanh HUD trên cùng dịu mắt `55%` mặc định (rê chuột sáng `100%`, chỉnh được `35%–100%` trong `F1`).
+  - **Cài đặt `F1` 4 Tab & Bỏ qua màn chờ VS / đọc tên (mặc định BẬT):** tách 4 tab rõ ràng (`Đồ họa & Âm thanh`, `Hệ thống & Tiện ích`, `Điều khiển`, `Phím tắt`); tùy chọn **Bỏ qua màn chờ VS / đọc tên tướng** vào thẳng sàn đấu (`0` khung chờ), đồng bộ cả phòng Online/LAN/Khán giả/Replay qua `NET v17` (tương thích ngược toàn bộ Replay cũ).
+  - **Sửa lỗi font UTF-8 / Mojibake & Song ngữ VI/EN 100%:** tự động khôi phục tệp `.ini` cũ bị lỗi font tiếng Việt và phủ dịch 100% thông báo Server Online, phòng LAN, hộp thoại và nút bấm UI (`1,426` khóa song ngữ).
 
 - **Nâng cấp giao thức `NET v16` — Mượt kèo Ping cao `300–400ms`, P2P xuyên NAT & Ưu tiên 2 đấu thủ (`v0.7.12-online`):**
   - **Tối ưu mượt hình ảnh kèo ping cao / xuyên quốc gia (`300–400ms`):** tự động mở rộng lên `7F` (`>= 330ms`) và `8F` (`>= 360ms`) cùng bộ đệm hồi phục rollback lên `18` khung, giảm rõ rệt giật hình và nhảy vị trí khi đánh đường dài mà vẫn giữ nguyên `100%` độ nhạy cho kèo mạng gần (`< 300ms`).
@@ -196,7 +201,7 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ## 🚀 Hướng Dẫn Cài Đặt & Chơi
 
-1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.7.12-online-win64.zip`**.
+1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.7.13-online-win64.zip`**.
 2. Giải nén ra một thư mục bất kỳ (ví dụ `D:\BR2-Reborn\`).
 3. Copy tệp đĩa game **`.bin`** (bản EU) đặt **ngay cạnh `br2_app.exe`** (hoặc bên trong thư mục `CD\`).
    ```text

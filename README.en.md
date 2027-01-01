@@ -8,7 +8,12 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (cri
 
 ---
 
-## 🎮 Current Features (`v0.7.12-online`)
+## 🎮 Current Features (`v0.7.13-online`)
+
+- **Responsive UI/UX Overhaul, 4-Tab `F1` Settings, Instant VS-Screen Skip (`NET v17`) & 100% VI/EN Localization (`v0.7.13-online`):**
+  - **Responsive UI/UX & Refined HUD:** wider `1120×700` default Launcher (auto-stacks Chat on narrow windows, zero text overlap at `100%–140%`); cleaner Room header with a prominent red-bordered **`Leave Room`** button on the bottom-left bar; explicit Ping labels (**`SRV XXms`**, **`~Relay XXms`**, **`LAN XXms`**) with unified 4-tier colors; softer `55%` default top HUD opacity (auto-brightens to `100%` on hover, configurable `35%–100%` in `F1`).
+  - **4-Tab `F1` Settings & Skip VS Screen / Announcer (ON by default):** split into `Graphics & Audio`, `System & Utilities`, `Controls`, and `Hotkeys` (Reset Defaults applies to active tab only); new **Skip VS Screen / Announcer** option jumps straight into the arena (`0`-frame wait), synced across Online/LAN/Spectators/Replays via `NET v17` (backward-compatible with older Replays).
+  - **UTF-8 / Mojibake Repair & 100% VI/EN Coverage:** auto-repairs legacy corrupted `.ini` Vietnamese fonts and localizes 100% of Online Server messages, LAN rooms, dialogs, and UI controls (`1,426` synced VI/EN keys).
 
 - **`NET v16` Upgrade — Smooth High-Ping (`300–400ms`), Enhanced P2P NAT Traversal & Fighter-First Spectators (`v0.7.12-online`):**
   - **Smoother High-Ping / Cross-Region Matches (`300–400ms`):** automatically scales delay to `7F` (`>= 330ms`) and `8F` (`>= 360ms`) with an `18`-frame rollback recovery buffer to cut visual stutter/warping on long-distance matches while keeping `100%` responsiveness for local/domestic ping (`< 300ms`).
@@ -196,7 +201,7 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (cri
 
 ## 🚀 Quick Start
 
-1. Download **`br2-reborn-v0.7.12-online-win64.zip`** from **[Releases](../../releases)**.
+1. Download **`br2-reborn-v0.7.13-online-win64.zip`** from **[Releases](../../releases)**.
 2. Extract it to any folder (e.g., `D:\BR2-Reborn\`).
 3. Place your EU **`.bin`** game disc image **next to `br2_app.exe`** (or inside `CD\`).
    ```text
