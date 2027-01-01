@@ -8,7 +8,12 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ---
 
-## 🎮 Tính Năng Hiện Có (`v0.7.11-online`)
+## 🎮 Tính Năng Hiện Có (`v0.7.12-online`)
+
+- **Nâng cấp giao thức `NET v16` — Mượt kèo Ping cao `300–400ms`, P2P xuyên NAT & Ưu tiên 2 đấu thủ (`v0.7.12-online`):**
+  - **Tối ưu mượt hình ảnh kèo ping cao / xuyên quốc gia (`300–400ms`):** tự động mở rộng lên `7F` (`>= 330ms`) và `8F` (`>= 360ms`) cùng bộ đệm hồi phục rollback lên `18` khung, giảm rõ rệt giật hình và nhảy vị trí khi đánh đường dài mà vẫn giữ nguyên `100%` độ nhạy cho kèo mạng gần (`< 300ms`).
+  - **Nâng cấp kết nối trực tiếp P2P xuyên NAT:** mở rộng dải dò cổng NAT lên 16 cổng, tự mở lại nhịp bắt tay khi đối thủ vào trận trễ và tăng độ bền khi mất gói — tăng mạnh tỉ lệ nối thẳng P2P trong khi vẫn bảo toàn cơ chế chống đứng hình NAT 1 chiều.
+  - **Ưu tiên tuyệt đối 2 đấu thủ & `Độ trễ phím tối thiểu` (`Minimum Input Delay`) trong `F1`:** thu nhỏ mạnh nhịp xả dữ liệu tải cảnh khán giả ở đường truyền xa/yếu để không gây nhảy ping cho 2 đấu thủ; giữ mức độ trễ quen tay khi mạng mượt và tự nâng theo phòng khi gặp kèo ping cao.
 
 - **Vá nóng Màn hình đen HD (GPU) trên card AMD Polaris DX12 (`v0.7.11-online`):**
   - Khắc phục tận gốc lỗi màn hình đen ở chế độ `HD (GPU)` trên một số dòng card AMD Polaris (`RX 580 2048SP`) chạy DirectX 12: tách bộ nhớ tham số khung hình sang Root CBV độc lập, bỏ `centroid` ở chế độ `1×`, và bổ sung cơ chế tự kiểm tra khung hình thật lúc khởi động để tự động chuyển sang `Vulkan` (hoặc hạ mức an toàn) mà không ảnh hưởng máy AMD Ryzen 5 5500U.
@@ -191,7 +196,7 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ## 🚀 Hướng Dẫn Cài Đặt & Chơi
 
-1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.7.11-online-win64.zip`**.
+1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.7.12-online-win64.zip`**.
 2. Giải nén ra một thư mục bất kỳ (ví dụ `D:\BR2-Reborn\`).
 3. Copy tệp đĩa game **`.bin`** (bản EU) đặt **ngay cạnh `br2_app.exe`** (hoặc bên trong thư mục `CD\`).
    ```text
