@@ -8,7 +8,11 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ---
 
-## 🎮 Tính Năng Hiện Có (`v0.7.14-online`)
+## 🎮 Tính Năng Hiện Có (`v0.7.15-online`)
+
+- **Vá nóng Văng trận khi Minimize (`-1073740791`) & Văng Xuất MP4 chuyển khung hình (`v0.7.15-online`):**
+  - **Vá triệt để lỗi tự văng giữa trận Online/LAN/Khán giả (`-1073740791`) khi thu nhỏ cửa sổ (Minimize) hoặc kéo hẹp màn hình:** sửa lỗi bố cục thẻ tên ở cỡ siêu nhỏ và tự tạm dừng vẽ đồ họa khi cửa sổ thu nhỏ mà vẫn giữ kết nối mạng chạy nền ổn định, không rớt trận.
+  - **Vá triệt để lỗi tự văng khi xuất video MP4 ở các đoạn chuyển khung hình Replay (`512×478` / `512×480`):** khóa an toàn biên bộ đệm khung hình mềm trước khi co giãn xuất video; cải thiện thông báo chẩn đoán VI/EN khi tiến trình dừng đột ngột (`0xC0000409`).
 
 - **Vá văng `-1073741571` khi Xuất MP4/Replay, Bật/Tắt Màn VS trong Replay & Cứng hóa Tải FFmpeg (`v0.7.14-online`):**
   - **Sửa triệt để lỗi tự văng tràn ngăn xếp (`-1073741571`) khi xuất video MP4 & xem Replay:** tối ưu bộ nhớ ngăn xếp và chia sẻ trực tiếp thiết bị đồ họa GPU sang luồng xuất video, giảm mạnh RAM tiêu thụ.
@@ -206,7 +210,7 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ## 🚀 Hướng Dẫn Cài Đặt & Chơi
 
-1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.7.14-online-win64.zip`**.
+1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.7.15-online-win64.zip`**.
 2. Giải nén ra một thư mục bất kỳ (ví dụ `D:\BR2-Reborn\`).
 3. Copy tệp đĩa game **`.bin`** (bản EU) đặt **ngay cạnh `br2_app.exe`** (hoặc bên trong thư mục `CD\`).
    ```text

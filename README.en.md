@@ -8,7 +8,11 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (cri
 
 ---
 
-## 🎮 Current Features (`v0.7.14-online`)
+## 🎮 Current Features (`v0.7.15-online`)
+
+- **Hotfix — Minimize Mid-Match Crash (`-1073740791`) & Replay MP4 Resolution-Switch Crash (`v0.7.15-online`):**
+  - **Eliminated Online/LAN/Spectator crashes (`-1073740791`) when minimizing or shrinking the window:** fixed nameplate layout at tiny sizes and cleanly pauses rendering while minimized while keeping network sync alive in the background with zero disconnects.
+  - **Fixed MP4 export crashes on Replay frame-size transitions (`512×478` / `512×480`):** safely clamped software framebuffer bounds before scaling, and improved VI/EN Launcher crash diagnostics (`0xC0000409`) pointing to `br2_error.log`.
 
 - **MP4/Replay Crash Fix (`-1073741571`), Replay/MP4 VS-Screen Toggle & Hardened FFmpeg Downloader (`v0.7.14-online`):**
   - **Eliminated stack-overflow crashes (`-1073741571`) during MP4 export and Replay playback:** optimized stack usage and shared the GPU device directly with the export worker, cutting RAM usage across Replay/Offline/MP4.
@@ -206,7 +210,7 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (cri
 
 ## 🚀 Quick Start
 
-1. Download **`br2-reborn-v0.7.14-online-win64.zip`** from **[Releases](../../releases)**.
+1. Download **`br2-reborn-v0.7.15-online-win64.zip`** from **[Releases](../../releases)**.
 2. Extract it to any folder (e.g., `D:\BR2-Reborn\`).
 3. Place your EU **`.bin`** game disc image **next to `br2_app.exe`** (or inside `CD\`).
    ```text
