@@ -6,9 +6,17 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 > **Lưu ý bản quyền (BYO-Disc):** Kho phát hành này **chỉ chứa tệp thực thi client (`br2_app.exe`)** — **không** đính kèm file đĩa game, ảnh BIOS hay tài sản có bản quyền. Người chơi tự cung cấp tệp đĩa game (bản EU) hợp lệ của mình.
 
+> 📱 **Bản Android ARM64 Cross-Play (Đấu chéo PC ↔ Mobile):** [Tải tại `SQKhanh/br2-reborn-release-android`](https://github.com/SQKhanh/br2-reborn-release-android)
+
 ---
 
-## 🎮 Tính Năng Hiện Có (`v0.7.15-online`)
+## 🎮 Tính Năng Hiện Có (`v0.8.0`)
+
+- **Đấu chéo PC ↔ Android (Cross-Play 60 FPS), Vá kẹt GPU Laptop, Emoji Màu & Giảm 91.8% RAM (`v0.8.0`):**
+  - **Đấu chéo PC ↔ Android (Cross-Play chuẩn xác từng khung hình 60 FPS):** đồng bộ 100% với người chơi trên điện thoại Android ARM64 qua cùng máy chủ Online & LAN IPv6.
+  - **Khắc phục triệt để lỗi kẹt GPU phần mềm (`safe_gpu=true` / WARP) gây lag trên laptop đồ họa tích hợp (như Intel i3-8145U):** nâng ngưỡng watchdog khởi tạo GPU lên `20 giây`, tự động dọn cờ cũ của bản `v0.7.15`, thêm nút gạt thủ công chế độ tương thích WARP trong `F1` và nút 1-Click **"Khôi phục GPU phần cứng"** ngay trên banner cảnh báo.
+  - **Emoji màu thật (`Segoe UI Emoji`) & Gõ Tiếng Việt IME:** hiển thị Emoji màu trực tiếp trong khung chat sảnh/phòng, thẻ tên và toast trong trận.
+  - **Tối ưu RAM (`-91.8%` RAM rollback ring ~12 MB HD):** mượt hơn cho máy cấu hình thấp; thêm tùy chọn **Vị trí Toast Chat 4 góc** (`Dưới giữa`, `Trên giữa`, `Góc trái`, `Góc phải`) trong `F1` và nút tải đĩa game qua URL trực tiếp (Google Drive / HTTP).
 
 - **Vá nóng Văng trận khi Minimize (`-1073740791`) & Văng Xuất MP4 chuyển khung hình (`v0.7.15-online`):**
   - **Vá triệt để lỗi tự văng giữa trận Online/LAN/Khán giả (`-1073740791`) khi thu nhỏ cửa sổ (Minimize) hoặc kéo hẹp màn hình:** sửa lỗi bố cục thẻ tên ở cỡ siêu nhỏ và tự tạm dừng vẽ đồ họa khi cửa sổ thu nhỏ mà vẫn giữ kết nối mạng chạy nền ổn định, không rớt trận.
@@ -210,7 +218,7 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ## 🚀 Hướng Dẫn Cài Đặt & Chơi
 
-1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.7.15-online-win64.zip`**.
+1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.8.0-win64.zip`**.
 2. Giải nén ra một thư mục bất kỳ (ví dụ `D:\BR2-Reborn\`).
 3. Copy tệp đĩa game **`.bin`** (bản EU) đặt **ngay cạnh `br2_app.exe`** (hoặc bên trong thư mục `CD\`).
    ```text

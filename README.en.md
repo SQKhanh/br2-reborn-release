@@ -6,9 +6,17 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (cri
 
 > **BYO-Disc Notice:** This repository distributes **client binaries only (`br2_app.exe`)**. No game disc images, PlayStation BIOS, or copyrighted assets are included. Users must supply their own legal EU game disc image.
 
+> 📱 **Android ARM64 Cross-Play Edition (PC ↔ Mobile):** [Download at `SQKhanh/br2-reborn-release-android`](https://github.com/SQKhanh/br2-reborn-release-android)
+
 ---
 
-## 🎮 Current Features (`v0.7.15-online`)
+## 🎮 Current Features (`v0.8.0`)
+
+- **PC ↔ Android Cross-Play (60 FPS), Laptop GPU Fix, Color Emoji & -91.8% Rollback RAM (`v0.8.0`):**
+  - **Frame-Exact PC ↔ Android Cross-Play (60 FPS):** 100% deterministic sync with Android ARM64 players on the same Online Server & IPv6 LAN.
+  - **Fixed Software-GPU (`safe_gpu=true` / WARP) Lockout on Integrated-GPU Laptops (e.g. Intel i3-8145U):** raised GPU init watchdog to `20s`, auto-clears stale `v0.7.15` flags, adds a manual WARP compatibility toggle in `F1` and a 1-Click **"Restore Hardware GPU"** banner button.
+  - **True Color Emoji (`Segoe UI Emoji`) & Vietnamese IME:** crisp color emojis in Lobby/Room chat, nameplates, and in-match toasts.
+  - **-91.8% Rollback Ring RAM (~12 MB HD), 4-Corner Chat Toast Position in `F1`** (`Bottom Center`, `Top Center`, `Top Left`, `Top Right`) and direct URL game-disc downloader (Google Drive / HTTP).
 
 - **Hotfix — Minimize Mid-Match Crash (`-1073740791`) & Replay MP4 Resolution-Switch Crash (`v0.7.15-online`):**
   - **Eliminated Online/LAN/Spectator crashes (`-1073740791`) when minimizing or shrinking the window:** fixed nameplate layout at tiny sizes and cleanly pauses rendering while minimized while keeping network sync alive in the background with zero disconnects.
@@ -210,7 +218,7 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (cri
 
 ## 🚀 Quick Start
 
-1. Download **`br2-reborn-v0.7.15-online-win64.zip`** from **[Releases](../../releases)**.
+1. Download **`br2-reborn-v0.8.0-win64.zip`** from **[Releases](../../releases)**.
 2. Extract it to any folder (e.g., `D:\BR2-Reborn\`).
 3. Place your EU **`.bin`** game disc image **next to `br2_app.exe`** (or inside `CD\`).
    ```text
