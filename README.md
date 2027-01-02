@@ -10,7 +10,11 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ---
 
-## 🎮 Tính Năng Hiện Có (`v0.8.0`)
+## 🎮 Tính Năng Hiện Có (`v0.8.1`)
+
+- **Nâng cấp `NET v18 · ONLINE v9` — Đại tu Đổi ghế nóng 2 pha, 3 Chế độ kết nối phòng, Tải đĩa 1-chạm & HUD `PERF` (`v0.8.1`):**
+  - **Đại tu Đổi ghế nóng (Hot-Swap) & Chống Desync:** cơ chế đổi ghế nóng 2 pha đồng bộ giữa PC và Android (tự đồng bộ cấu hình nút và bảo toàn Replay), sửa triệt để các nguyên nhân lệch trạng thái khi đổi ghế giữa chừng hoặc chơi Cross-Play PC ↔ Mobile; sửa lỗi cắt hiển thị ping (`SRV ...ms`) trên màn hình PC cỡ nhỏ / 125% DPI.
+  - **Kết nối Online, LAN & Tải đĩa 1-chạm:** điền sẵn liên kết tải đĩa 1-chạm mặc định; 3 chế độ kết nối phòng Online (`Tự động`, `Chỉ P2P`, `Buộc Relay`) đổi nóng ngay trong trận; sao chép đa địa chỉ phòng LAN (Mã mời / WAN / LAN, mặc định che mờ IP); hiện biểu tượng nền tảng (`PC`/`Mobile`) & loại mạng (`LAN`/`Wi-Fi`/`4G`), thẻ tên 2 đấu thủ căn chuẩn thanh máu kèm huy hiệu chuỗi thắng `★ NW`, và tùy chọn **`PERF (CPU | GPU ms)`** trên thanh HUD.
 
 - **Đấu chéo PC ↔ Android (Cross-Play 60 FPS), Vá kẹt GPU Laptop, Emoji Màu & Giảm 91.8% RAM (`v0.8.0`):**
   - **Đấu chéo PC ↔ Android (Cross-Play chuẩn xác từng khung hình 60 FPS):** đồng bộ 100% với người chơi trên điện thoại Android ARM64 qua cùng máy chủ Online & LAN IPv6.
@@ -218,7 +222,7 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ## 🚀 Hướng Dẫn Cài Đặt & Chơi
 
-1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.8.0-win64.zip`**.
+1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.8.1-win64.zip`**.
 2. Giải nén ra một thư mục bất kỳ (ví dụ `D:\BR2-Reborn\`).
 3. Copy tệp đĩa game **`.bin`** (bản EU) đặt **ngay cạnh `br2_app.exe`** (hoặc bên trong thư mục `CD\`).
    ```text

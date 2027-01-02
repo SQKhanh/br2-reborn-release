@@ -10,7 +10,11 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (cri
 
 ---
 
-## 🎮 Current Features (`v0.8.0`)
+## 🎮 Current Features (`v0.8.1`)
+
+- **`NET v18 · ONLINE v9` — 2-Phase Hot-Swap Overhaul, 3 Room Connection Modes, 1-Tap Disc Download & `PERF` HUD (`v0.8.1`):**
+  - **2-Phase Hot-Swap & Anti-Desync:** synced 2-phase mid-match seat swapping across PC and Android (preserves bindings & Replays) eliminating Cross-Play & hot-swap desyncs; fixed clipped `SRV ...ms` ping text on compact PC screens / 125% DPI.
+  - **Online/LAN Networking & 1-Tap Disc Setup:** pre-filled 1-tap default disc download link; 3 live-switchable Online room connection modes (`Auto P2P + Relay`, `P2P Only`, `Force Relay`); multi-address LAN copy (Invite Code / WAN / LAN with masked IP by default); platform (`PC`/`Mobile`) & network (`LAN`/`Wi-Fi`/`4G`) badges, health-bar-aligned nameplates with win-streak `★ NW` badges, and optional **`PERF (CPU | GPU ms)`** HUD metrics.
 
 - **PC ↔ Android Cross-Play (60 FPS), Laptop GPU Fix, Color Emoji & -91.8% Rollback RAM (`v0.8.0`):**
   - **Frame-Exact PC ↔ Android Cross-Play (60 FPS):** 100% deterministic sync with Android ARM64 players on the same Online Server & IPv6 LAN.
@@ -218,7 +222,7 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (cri
 
 ## 🚀 Quick Start
 
-1. Download **`br2-reborn-v0.8.0-win64.zip`** from **[Releases](../../releases)**.
+1. Download **`br2-reborn-v0.8.1-win64.zip`** from **[Releases](../../releases)**.
 2. Extract it to any folder (e.g., `D:\BR2-Reborn\`).
 3. Place your EU **`.bin`** game disc image **next to `br2_app.exe`** (or inside `CD\`).
    ```text
