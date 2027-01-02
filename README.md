@@ -10,7 +10,12 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ---
 
-## 🎮 Tính Năng Hiện Có (`v0.8.1`)
+## 🎮 Tính Năng Hiện Có (`v0.8.2`)
+
+- **Vá kẹt di chuyển PC khi Alt+Tab/F1, Tự lưu Replay cho Khán giả & Bỏ cảnh báo Replay thừa (`v0.8.2`):**
+  - **Vá lỗi kẹt di chuyển sang trái trên PC khi quay lại cửa sổ trận đấu 3D:** khắc phục triệt để tình trạng nhân vật tự đi sang trái sau khi Alt+Tab, bấm ra ngoài cửa sổ hoặc đóng/mở menu Cài đặt `F1`.
+  - **Tự động lưu Replay `.br2rep` cho Khán giả (PC & Android, Online & LAN):** tự lưu trọn vẹn từ đầu trận hoặc từ thời điểm vào xem giữa trận, nối liền mạch khi được đổi ghế lên thi đấu; có công tắc `Tự lưu Replay khi xem trận` trong Cài đặt (`Hệ thống`).
+  - **Bỏ cảnh báo lệch phiên bản Replay thừa:** không còn hiện cảnh báo vàng với các tệp Replay cùng lõi tương thích (`v0.7.5` – `v0.8.2`), vẫn giữ cảnh báo khi gặp tệp thực sự không tương thích.
 
 - **Nâng cấp `NET v18 · ONLINE v9` — Đại tu Đổi ghế nóng 2 pha, 3 Chế độ kết nối phòng, Tải đĩa 1-chạm & HUD `PERF` (`v0.8.1`):**
   - **Đại tu Đổi ghế nóng (Hot-Swap) & Chống Desync:** cơ chế đổi ghế nóng 2 pha đồng bộ giữa PC và Android (tự đồng bộ cấu hình nút và bảo toàn Replay), sửa triệt để các nguyên nhân lệch trạng thái khi đổi ghế giữa chừng hoặc chơi Cross-Play PC ↔ Mobile; sửa lỗi cắt hiển thị ping (`SRV ...ms`) trên màn hình PC cỡ nhỏ / 125% DPI.
@@ -222,7 +227,7 @@ Bản phát hành chính thức của **Bloody Roar 2 Reborn** — client PC nat
 
 ## 🚀 Hướng Dẫn Cài Đặt & Chơi
 
-1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.8.1-win64.zip`**.
+1. Vào mục **[Releases](../../releases)** và tải gói **`br2-reborn-v0.8.2-win64.zip`**.
 2. Giải nén ra một thư mục bất kỳ (ví dụ `D:\BR2-Reborn\`).
 3. Copy tệp đĩa game **`.bin`** (bản EU) đặt **ngay cạnh `br2_app.exe`** (hoặc bên trong thư mục `CD\`).
    ```text

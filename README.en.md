@@ -10,7 +10,12 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (cri
 
 ---
 
-## 🎮 Current Features (`v0.8.1`)
+## 🎮 Current Features (`v0.8.2`)
+
+- **PC Alt+Tab/F1 Stuck-Left Fix, Spectator Auto-Replay & Cleaner Replay Compatibility (`v0.8.2`):**
+  - **Fixed PC Stuck-Left Movement on Returning to 3D Match:** eliminates characters walking left on their own after Alt+Tab, clicking outside the window, or opening/closing `F1` Settings.
+  - **Automatic `.br2rep` Replay Saving for Spectators (PC & Android, Online & LAN):** saves full matches from start or from mid-match join, seamlessly continuing if promoted to a fighter seat; enabled by default with a `Auto-save Spectator Replay` toggle in Settings (`System`).
+  - **Removed Redundant Replay Version Warnings:** no more yellow mismatch banners for compatible Replays (`v0.7.5` – `v0.8.2`) while keeping warnings for genuinely incompatible files.
 
 - **`NET v18 · ONLINE v9` — 2-Phase Hot-Swap Overhaul, 3 Room Connection Modes, 1-Tap Disc Download & `PERF` HUD (`v0.8.1`):**
   - **2-Phase Hot-Swap & Anti-Desync:** synced 2-phase mid-match seat swapping across PC and Android (preserves bindings & Replays) eliminating Cross-Play & hot-swap desyncs; fixed clipped `SRV ...ms` ping text on compact PC screens / 125% DPI.
@@ -222,7 +227,7 @@ Official binary releases of **Bloody Roar 2 Reborn** — a native PC client (cri
 
 ## 🚀 Quick Start
 
-1. Download **`br2-reborn-v0.8.1-win64.zip`** from **[Releases](../../releases)**.
+1. Download **`br2-reborn-v0.8.2-win64.zip`** from **[Releases](../../releases)**.
 2. Extract it to any folder (e.g., `D:\BR2-Reborn\`).
 3. Place your EU **`.bin`** game disc image **next to `br2_app.exe`** (or inside `CD\`).
    ```text
